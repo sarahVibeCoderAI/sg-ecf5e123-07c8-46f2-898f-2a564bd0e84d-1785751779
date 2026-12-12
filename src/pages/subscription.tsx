@@ -151,7 +151,7 @@ export default function Subscription() {
         {/* Hero Banner */}
         <section className="relative h-[50vh] lg:h-[60vh] overflow-hidden">
           <Image
-            src="/Sarah_C_C_Subscription_Photoshoot_May_2024-27.jpg"
+            src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024-27.jpg"
             alt="Nourish Every Day"
             fill
             className="object-cover"
@@ -171,7 +171,7 @@ export default function Subscription() {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden order-2 lg:order-1">
                 <Image
-                  src="/Sarah_C_C_Subscription_Photoshoot_May_2024-12_1_.jpg"
+                  src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024-12_1_.jpg"
                   alt="Meal subscription delivery"
                   fill
                   className="object-cover"
@@ -290,7 +290,7 @@ export default function Subscription() {
               </div>
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden order-1 lg:order-2">
                 <Image
-                  src="/Sarah_C_C_Subscription_Photoshoot_May_2024-29.jpg"
+                  src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024-29.jpg"
                   alt="Meal subscription"
                   fill
                   className="object-cover"
@@ -342,7 +342,7 @@ export default function Subscription() {
               <div className="flex gap-4 min-w-max">
                 <div className="relative w-80 h-80 rounded-xl overflow-hidden flex-shrink-0">
                   <Image
-                    src="/Sarah_C_C_Subscription_Photoshoot_May_2024-47.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024-47.jpg"
                     alt="Meal subscription"
                     fill
                     className="object-cover"
@@ -350,7 +350,7 @@ export default function Subscription() {
                 </div>
                 <div className="relative w-80 h-80 rounded-xl overflow-hidden flex-shrink-0">
                   <Image
-                    src="/Sarah_C_C_Subscription_Photoshoot_May_2024-19.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024-19.jpg"
                     alt="Meal subscription"
                     fill
                     className="object-cover"
@@ -358,7 +358,7 @@ export default function Subscription() {
                 </div>
                 <div className="relative w-80 h-80 rounded-xl overflow-hidden flex-shrink-0">
                   <Image
-                    src="/Sarah_C_C_Subscription_Photoshoot_May_2024-45_1_.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024-45_1_.jpg"
                     alt="Meal subscription"
                     fill
                     className="object-cover"
@@ -366,7 +366,7 @@ export default function Subscription() {
                 </div>
                 <div className="relative w-80 h-80 rounded-xl overflow-hidden flex-shrink-0">
                   <Image
-                    src="/Sarah_C_C_Subscription_Photoshoot_May_2024-34.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024-34.jpg"
                     alt="Meal subscription"
                     fill
                     className="object-cover"
@@ -374,7 +374,7 @@ export default function Subscription() {
                 </div>
                 <div className="relative w-80 h-80 rounded-xl overflow-hidden flex-shrink-0">
                   <Image
-                    src="/Sarah_C_C_Subscription_Photoshoot_May_2024-32.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024-32.jpg"
                     alt="Meal subscription"
                     fill
                     className="object-cover"
@@ -382,7 +382,7 @@ export default function Subscription() {
                 </div>
                 <div className="relative w-80 h-80 rounded-xl overflow-hidden flex-shrink-0">
                   <Image
-                    src="/Sarah_C_C_Subscription_Photoshoot_May_2024-22.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024-22.jpg"
                     alt="Meal subscription"
                     fill
                     className="object-cover"
@@ -390,7 +390,7 @@ export default function Subscription() {
                 </div>
                 <div className="relative w-80 h-80 rounded-xl overflow-hidden flex-shrink-0">
                   <Image
-                    src="/Sarah_C_C_Subscription_Photoshoot_May_2024.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024.jpg"
                     alt="Meal subscription"
                     fill
                     className="object-cover"
@@ -398,7 +398,7 @@ export default function Subscription() {
                 </div>
                 <div className="relative w-80 h-80 rounded-xl overflow-hidden flex-shrink-0">
                   <Image
-                    src="/BAG08141.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/BAG08141.jpg"
                     alt="Meal subscription"
                     fill
                     className="object-cover"
@@ -616,7 +616,7 @@ export default function Subscription() {
               </div>
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden">
                 <Image
-                  src="/Sarah_C_C_Subscription_Photoshoot_May_2024-42_1_.jpg"
+                  src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024-42_1_.jpg"
                   alt="Trial meal pack"
                   fill
                   className="object-cover"
@@ -724,7 +724,7 @@ export default function Subscription() {
           <div className="overflow-y-auto p-4" style={{ maxHeight: 'calc(85vh - 80px)' }}>
             <div className="relative w-full aspect-[3/4]">
               <Image
-                src="/WhatsApp_Image_2026-07-23_at_15.36.03.jpeg"
+                src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/WhatsApp_Image_2026-07-23_at_15.36.03.jpeg"
                 alt="Sample meal subscription menu"
                 fill
                 className="object-contain rounded-lg shadow-sm"

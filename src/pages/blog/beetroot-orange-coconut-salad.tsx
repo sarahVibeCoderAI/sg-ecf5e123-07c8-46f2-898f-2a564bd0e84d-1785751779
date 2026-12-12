@@ -10,7 +10,7 @@ export default function BeetrootOrangeCoconutSalad() {
       <SEO
         title="Beetroot, Orange + Coconut Salad - The Notebook | Copper + Cloves"
         description="For the hot summer days, we've come up with a quick and easy recipe- beetroots, oranges and coconuts come together in this refreshing, colourful salad."
-        image="https://copperandcloves.com/wp-content/uploads/2024/04/salad4-1.png"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/beetroot-orange-coconut-salad.jpg"
       />
       <Navigation />
       <main className="min-h-screen bg-background">
@@ -40,7 +40,7 @@ export default function BeetrootOrangeCoconutSalad() {
 
           <div className="mb-12">
             <img
-              src="https://copperandcloves.com/wp-content/uploads/2024/04/salad4-1.png"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/beetroot-orange-coconut-salad.jpg"
               alt="Beetroot, Orange + Coconut Salad"
               className="w-full h-auto rounded-lg"
             />

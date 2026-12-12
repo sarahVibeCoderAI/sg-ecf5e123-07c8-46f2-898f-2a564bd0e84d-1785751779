@@ -94,7 +94,7 @@ export default function Careers() {
               <div className="grid grid-cols-2 md:grid-cols-5 gap-4 mb-12">
                 <div className="aspect-square relative rounded-lg overflow-hidden">
                   <Image
-                    src="/c_c_cafe_36_.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/c_c_cafe_36_.jpg"
                     alt="Team at work"
                     fill
                     className="object-cover"
@@ -102,7 +102,7 @@ export default function Careers() {
                 </div>
                 <div className="aspect-square relative rounded-lg overflow-hidden">
                   <Image
-                    src="/DSC06545.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/DSC06545.jpg"
                     alt="Cafe team"
                     fill
                     className="object-cover"
@@ -110,7 +110,7 @@ export default function Careers() {
                 </div>
                 <div className="aspect-square relative rounded-lg overflow-hidden">
                   <Image
-                    src="/BAG00651.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/BAG00651.jpg"
                     alt="Kitchen team"
                     fill
                     className="object-cover"
@@ -118,7 +118,7 @@ export default function Careers() {
                 </div>
                 <div className="aspect-square relative rounded-lg overflow-hidden">
                   <Image
-                    src="/BAG00661.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/BAG00661.jpg"
                     alt="Team culture"
                     fill
                     className="object-cover"
@@ -127,7 +127,7 @@ export default function Careers() {
                 </div>
                 <div className="aspect-square relative rounded-lg overflow-hidden">
                   <Image
-                    src="/DSC08778-2.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/DSC08778-2.jpg"
                     alt="Working together"
                     fill
                     className="object-cover"

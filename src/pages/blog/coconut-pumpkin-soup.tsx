@@ -12,7 +12,7 @@ export default function CoconutPumpkinSoup() {
       <SEO
         title="One-pot Coconut Pumpkin Soup | The Notebook"
         description="Simmering vegetables with fragrant spices altogether in one pot makes an easy and hassle-free comforting dinner. This filling soup has a creamy texture with deep flavours."
-        image="https://copperandcloves.com/wp-content/uploads/2024/04/pumpkin-soup_02-1.png"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/coconut-pumpkin-soup.jpg"
       />
       <Navigation />
       <main className="min-h-screen bg-sand pt-24 pb-16">
@@ -42,7 +42,7 @@ export default function CoconutPumpkinSoup() {
 
           <div className="relative aspect-[16/9] mb-12 rounded-lg overflow-hidden">
             <Image
-              src="https://copperandcloves.com/wp-content/uploads/2024/04/pumpkin-soup_02-1.png"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/coconut-pumpkin-soup.jpg"
               alt="One-pot Coconut Pumpkin Soup"
               fill
               className="object-cover"

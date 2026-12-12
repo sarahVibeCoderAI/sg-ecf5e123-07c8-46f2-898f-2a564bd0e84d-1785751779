@@ -11,7 +11,7 @@ interface SEOProps {
 export function SEOElements({
   title = "CopperAndCloves",
   description = "Wellness, Made Simple.",
-  image = "/og-image.png",
+  image = "https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/og-image.png",
   url,
 }: SEOProps) {
   return (
@@ -41,7 +41,7 @@ export function SEOElements({
 export function SEO({
   title = "Hello World",
   description = "Welcome to my app",
-  image = "/og-image.png",
+  image = "https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/og-image.png",
   url,
 }: SEOProps) {
   return (

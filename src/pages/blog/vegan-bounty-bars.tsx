@@ -10,7 +10,7 @@ export default function VeganBountyBars() {
       <SEO
         title="Vegan 'bounty' Bars - The Notebook | Copper + Cloves"
         description="Do you remember Bounty bars? We decided to make a vegan and healthier version of this classic, using local, Indian ingredients."
-        image="https://copperandcloves.com/wp-content/uploads/2024/04/bar2-1.png"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/vegan-bounty-bars.jpg"
       />
       <Navigation />
       <main className="min-h-screen bg-background">
@@ -40,7 +40,7 @@ export default function VeganBountyBars() {
 
           <div className="mb-12">
             <img
-              src="https://copperandcloves.com/wp-content/uploads/2024/04/bar2-1.png"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/vegan-bounty-bars.jpg"
               alt="Vegan 'bounty' Bars"
               className="w-full h-auto rounded-lg"
             />

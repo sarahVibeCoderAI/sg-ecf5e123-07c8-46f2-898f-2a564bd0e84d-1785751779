@@ -10,7 +10,7 @@ export default function NoBakeCarrotBites() {
       <SEO
         title="No-bake Carrot Bites - The Notebook | Copper + Cloves"
         description="This is a great no-cook recipe to make ahead of time, so you have a go-to healthy dessert in the fridge. It is packed full of healthy nourishing ingredients."
-        image="https://copperandcloves.com/wp-content/webp-express/webp-images/uploads/2024/04/bites4-1.png.webp"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/no-bake-carrot-bites.jpg"
       />
       <Navigation />
       <main className="min-h-screen bg-background">
@@ -40,7 +40,7 @@ export default function NoBakeCarrotBites() {
 
           <div className="mb-12">
             <img
-              src="https://copperandcloves.com/wp-content/webp-express/webp-images/uploads/2024/04/bites4-1.png.webp"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/no-bake-carrot-bites.jpg"
               alt="No-bake Carrot Bites"
               className="w-full h-auto rounded-lg"
             />

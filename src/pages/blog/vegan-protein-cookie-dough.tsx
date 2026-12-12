@@ -12,7 +12,7 @@ export default function VeganProteinCookieDough() {
       <SEO
         title="Vegan Protein Cookie Dough | The Notebook"
         description="We used to love licking the bowl when baking, it can be such a joyful moment that brings out our inner child! This recipe aims to give you that nostalgic moment, without the uncomfortable feeling that can come from eating raw dough."
-        image="https://copperandcloves.com/wp-content/webp-express/webp-images/uploads/2024/04/dough5-1.png.webp"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/vegan-protein-cookie-dough.jpg"
       />
       <Navigation />
       <main className="min-h-screen bg-sand pt-24 pb-16">
@@ -42,7 +42,7 @@ export default function VeganProteinCookieDough() {
 
           <div className="relative aspect-[16/9] mb-12 rounded-lg overflow-hidden">
             <Image
-              src="https://copperandcloves.com/wp-content/webp-express/webp-images/uploads/2024/04/dough5-1.png.webp"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/vegan-protein-cookie-dough.jpg"
               alt="Vegan Protein Cookie Dough"
               fill
               className="object-cover"

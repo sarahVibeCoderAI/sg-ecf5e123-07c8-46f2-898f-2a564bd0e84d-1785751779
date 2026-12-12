@@ -35,8 +35,10 @@ const nextConfig = {
   images: {
     remotePatterns: [
       {
+        // All site images live in this bucket (see README)
         protocol: "https",
-        hostname: "**",
+        hostname: "copper-cloves-website.s3.ap-south-1.amazonaws.com",
+        pathname: "/website/**",
       },
     ],
   },

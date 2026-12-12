@@ -12,7 +12,7 @@ export default function ChocolateDippedBananaSkewers() {
       <SEO
         title="Chocolate Dipped Banana + Almond Butter Skewers | The Notebook"
         description="These skewers are healthy, easy to make treats! Kids love them and it's fun to get them involved in making them too."
-        image="https://copperandcloves.com/wp-content/uploads/2024/04/skewer3-1.png"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/chocolate-dipped-banana-skewers.jpg"
       />
       <Navigation />
       <main className="min-h-screen bg-sand pt-24 pb-16">
@@ -42,7 +42,7 @@ export default function ChocolateDippedBananaSkewers() {
 
           <div className="relative aspect-[16/9] mb-12 rounded-lg overflow-hidden">
             <Image
-              src="https://copperandcloves.com/wp-content/uploads/2024/04/skewer3-1.png"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/chocolate-dipped-banana-skewers.jpg"
               alt="Chocolate Dipped Banana + Almond Butter Skewers"
               fill
               className="object-cover"

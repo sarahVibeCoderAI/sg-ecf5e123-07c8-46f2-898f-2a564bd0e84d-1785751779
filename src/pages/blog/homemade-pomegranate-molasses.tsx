@@ -10,7 +10,7 @@ export default function HomemadePomegranateMolasses() {
       <SEO
         title="Homemade Pomegranate Molasses - The Notebook | Copper + Cloves"
         description="Making your own pomegranate molasses is surprisingly simple and far more affordable than buying it. A culinary game changer with tart yet sweet flavour."
-        image="https://copperandcloves.com/wp-content/uploads/2024/04/Molasses-5_02-1.png"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/homemade-pomegranate-molasses.jpg"
       />
       <Navigation />
       <main className="min-h-screen bg-background">
@@ -40,7 +40,7 @@ export default function HomemadePomegranateMolasses() {
 
           <div className="mb-12">
             <img
-              src="https://copperandcloves.com/wp-content/uploads/2024/04/Molasses-5_02-1.png"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/homemade-pomegranate-molasses.jpg"
               alt="Homemade Pomegranate Molasses"
               className="w-full h-auto rounded-lg"
             />

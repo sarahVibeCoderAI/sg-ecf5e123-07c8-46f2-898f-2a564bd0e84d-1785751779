@@ -12,7 +12,7 @@ export default function AvocadoLimeCheesecake() {
       <SEO
         title="Avocado Lime Vegan Cheesecake | The Notebook"
         description="This no-bake cheesecake is super easy to make and packed full of healthy fats and antioxidants. Perfect for when you have people coming over- it's the kind of dessert that leaves an impression!"
-        image="https://copperandcloves.com/wp-content/webp-express/webp-images/uploads/2024/04/cheesecake4-1.png.webp"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/avocado-lime-cheesecake.jpg"
       />
       <Navigation />
       <main className="min-h-screen bg-sand pt-24 pb-16">
@@ -42,7 +42,7 @@ export default function AvocadoLimeCheesecake() {
 
           <div className="relative aspect-[16/9] mb-12 rounded-lg overflow-hidden">
             <Image
-              src="https://copperandcloves.com/wp-content/webp-express/webp-images/uploads/2024/04/cheesecake4-1.png.webp"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/avocado-lime-cheesecake.jpg"
               alt="Avocado Lime Vegan Cheesecake"
               fill
               className="object-cover"

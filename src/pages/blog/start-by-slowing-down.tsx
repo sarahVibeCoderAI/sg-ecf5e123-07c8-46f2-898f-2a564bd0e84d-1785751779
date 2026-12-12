@@ -11,7 +11,7 @@ export default function StartBySlowingDown() {
       <SEO
         title="Start by Slowing Down — Mindful Eating Part 1 | Copper + Cloves"
         description="Before we ever talk about what to eat, there is a quieter, more powerful place to begin — the simple act of eating slowly, and actually being there while you do it."
-        image="/Sarah_C_C_Subscription_Photoshoot_May_2024-22_1_.jpg"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024-22_1_.jpg"
       />
       <Navigation />
       <main className="min-h-screen bg-background pt-24 pb-16">
@@ -48,7 +48,7 @@ export default function StartBySlowingDown() {
 
           <div className="relative w-full h-[400px] sm:h-[500px] rounded-2xl overflow-hidden mb-12">
             <Image
-              src="/Sarah_C_C_Subscription_Photoshoot_May_2024-22_1_.jpg"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024-22_1_.jpg"
               alt="Mindful eating at Copper + Cloves"
               fill
               className="object-cover"

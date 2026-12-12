@@ -64,7 +64,7 @@ export default function SriLankanCoconutDal() {
 
               <div className="aspect-video rounded-lg overflow-hidden">
                 <img
-                  src="https://copperandcloves.com/wp-content/uploads/2020/08/e840610bd7468226aa6d296e90c65a2e-1.png"
+                  src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/sri-lankan-coconut-dal.jpg"
                   alt="Sri Lankan Coconut Dal"
                   className="w-full h-full object-cover"
                 />

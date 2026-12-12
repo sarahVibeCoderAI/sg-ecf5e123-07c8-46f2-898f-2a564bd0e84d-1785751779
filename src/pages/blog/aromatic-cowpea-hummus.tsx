@@ -12,7 +12,7 @@ export default function AromaticCowpeaHummus() {
       <SEO
         title="Aromatic Cowpea Hummus | The Notebook"
         description="This is a little twist on classic hummus- we swapped chickpeas for cowpeas, or lobia, a widely available pulse in India that is a powerhouse of nutrition."
-        image="https://copperandcloves.com/wp-content/webp-express/webp-images/uploads/2024/04/rectangle_02-1-1.png.webp"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/aromatic-cowpea-hummus.jpg"
       />
       <Navigation />
       <main className="min-h-screen bg-sand pt-24 pb-16">
@@ -42,7 +42,7 @@ export default function AromaticCowpeaHummus() {
 
           <div className="relative aspect-[16/9] mb-12 rounded-lg overflow-hidden">
             <Image
-              src="https://copperandcloves.com/wp-content/webp-express/webp-images/uploads/2024/04/rectangle_02-1-1.png.webp"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/aromatic-cowpea-hummus.jpg"
               alt="Aromatic Cowpea Hummus"
               fill
               className="object-cover"

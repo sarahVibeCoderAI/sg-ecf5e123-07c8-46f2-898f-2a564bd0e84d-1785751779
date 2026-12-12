@@ -12,7 +12,7 @@ export default function CharredTomatoBellPepperSoup() {
       <SEO
         title="Charred Tomato + Bell Pepper Soup | The Notebook"
         description="The monsoons are finally here with their gloomy skies and chilly winds and there's nothing better than cosying up with a good book and a hot bowl of soup in this weather! This soup is full of fibre, vitamin C and healthy fats."
-        image="https://copperandcloves.com/wp-content/uploads/2024/04/Tomato-soup_01-1.png"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/charred-tomato-bell-pepper-soup.jpg"
       />
       <Navigation />
       <main className="min-h-screen bg-sand pt-24 pb-16">
@@ -42,7 +42,7 @@ export default function CharredTomatoBellPepperSoup() {
 
           <div className="relative aspect-[16/9] mb-12 rounded-lg overflow-hidden">
             <Image
-              src="https://copperandcloves.com/wp-content/uploads/2024/04/Tomato-soup_01-1.png"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/charred-tomato-bell-pepper-soup.jpg"
               alt="Charred Tomato + Bell Pepper Soup"
               fill
               className="object-cover"

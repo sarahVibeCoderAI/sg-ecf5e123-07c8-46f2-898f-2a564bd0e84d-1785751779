@@ -10,7 +10,7 @@ export default function JamunCompote() {
       <SEO
         title="Jamun Compote - The Notebook | Copper + Cloves"
         description="Summers bring mangoes and when they go, they leave us with jamuns. This jamun compote helps to extend the season."
-        image="https://copperandcloves.com/wp-content/uploads/2024/04/compote4-1.png"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/jamun-compote.jpg"
       />
       <Navigation />
       <main className="min-h-screen bg-background">
@@ -40,7 +40,7 @@ export default function JamunCompote() {
 
           <div className="mb-12">
             <img
-              src="https://copperandcloves.com/wp-content/uploads/2024/04/compote4-1.png"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/jamun-compote.jpg"
               alt="Jamun Compote"
               className="w-full h-auto rounded-lg"
             />

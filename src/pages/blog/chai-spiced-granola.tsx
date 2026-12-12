@@ -10,7 +10,7 @@ export default function ChaiSpicedGranola() {
       <SEO
         title="Chai Spiced Granola - The Notebook | Copper + Cloves"
         description="The beauty of this recipe is that you can play around with the ingredients so much. If you prefer walnuts to almonds- just swap them in!"
-        image="https://copperandcloves.com/wp-content/uploads/2024/04/granola3-1.png"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/chai-spiced-granola.jpg"
       />
       <Navigation />
       <main className="min-h-screen bg-background">
@@ -40,7 +40,7 @@ export default function ChaiSpicedGranola() {
 
           <div className="mb-12">
             <img
-              src="https://copperandcloves.com/wp-content/uploads/2024/04/granola3-1.png"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/chai-spiced-granola.jpg"
               alt="Chai Spiced Granola"
               className="w-full h-auto rounded-lg"
             />

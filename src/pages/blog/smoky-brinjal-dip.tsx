@@ -10,7 +10,7 @@ export default function SmokyBrinjalDip() {
       <SEO
         title="Smoky Brinjal Dip - The Notebook | Copper + Cloves"
         description="Dips are the perfect sharing food for when you have guests, and are easy to make in batches. This smoky brinjal dip will be the star of your next dinner party."
-        image="https://copperandcloves.com/wp-content/webp-express/webp-images/uploads/2024/04/brinjaldip5-1.png.webp"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/smoky-brinjal-dip.jpg"
       />
       <Navigation />
       <main className="min-h-screen bg-background">
@@ -40,7 +40,7 @@ export default function SmokyBrinjalDip() {
 
           <div className="mb-12">
             <img
-              src="https://copperandcloves.com/wp-content/webp-express/webp-images/uploads/2024/04/brinjaldip5-1.png.webp"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/smoky-brinjal-dip.jpg"
               alt="Smoky Brinjal Dip"
               className="w-full h-auto rounded-lg"
             />

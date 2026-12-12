@@ -43,7 +43,7 @@ export default function Home() {
         <section className="relative h-[600px] lg:h-[700px] flex items-center">
           <div className="absolute inset-0">
             <Image
-              src="/hero-image/IMG_25612023Raj_Kashyap.JPG"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/hero-image/IMG_25612023Raj_Kashyap.JPG"
               alt="Copper + Cloves cafe interior"
               fill
               className="object-cover object-[center_35%]"
@@ -379,7 +379,7 @@ export default function Home() {
                 {/* Row 1 */}
                 <div className="col-span-4 aspect-[4/3] relative rounded-lg overflow-hidden">
                   <Image
-                    src="/Cafe-15.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Cafe-15.jpg"
                     alt="Fresh prepared food"
                     fill
                     className="object-cover"
@@ -387,7 +387,7 @@ export default function Home() {
                 </div>
                 <div className="col-span-2 aspect-square relative rounded-lg overflow-hidden">
                   <Image
-                    src="/C_C_-_B-158.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/C_C_-_B-158.jpg"
                     alt="Cafe detail"
                     fill
                     className="object-cover"
@@ -397,7 +397,7 @@ export default function Home() {
                 {/* Row 2 */}
                 <div className="col-span-3 aspect-[3/4] relative rounded-lg overflow-hidden">
                   <Image
-                    src="/BAG08771.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/BAG08771.jpg"
                     alt="Colorful bowl"
                     fill
                     className="object-cover"
@@ -405,7 +405,7 @@ export default function Home() {
                 </div>
                 <div className="col-span-3 aspect-[3/4] relative rounded-lg overflow-hidden">
                   <Image
-                    src="/CCa-3.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/CCa-3.jpg"
                     alt="Fresh ingredients"
                     fill
                     className="object-cover"
@@ -415,7 +415,7 @@ export default function Home() {
                 {/* Row 3 */}
                 <div className="col-span-2 aspect-square relative rounded-lg overflow-hidden">
                   <Image
-                    src="/BAG08143.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/BAG08143.jpg"
                     alt="Plated meal"
                     fill
                     className="object-cover"
@@ -423,7 +423,7 @@ export default function Home() {
                 </div>
                 <div className="col-span-4 aspect-[4/3] relative rounded-lg overflow-hidden">
                   <Image
-                    src="/CANDCTOW_15_10-39.JPG"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/CANDCTOW_15_10-39.JPG"
                     alt="Cafe atmosphere"
                     fill
                     className="object-cover"
@@ -433,7 +433,7 @@ export default function Home() {
                 {/* Row 4 */}
                 <div className="col-span-3 aspect-square relative rounded-lg overflow-hidden">
                   <Image
-                    src="/BAG08132.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/BAG08132.jpg"
                     alt="Fresh bowl"
                     fill
                     className="object-cover"
@@ -441,7 +441,7 @@ export default function Home() {
                 </div>
                 <div className="col-span-3 aspect-square relative rounded-lg overflow-hidden">
                   <Image
-                    src="/C-C_Cafe-20.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/C-C_Cafe-20.jpg"
                     alt="Cafe interior"
                     fill
                     className="object-cover"
@@ -451,7 +451,7 @@ export default function Home() {
                 {/* Row 5 */}
                 <div className="col-span-6 aspect-[5/2] relative rounded-lg overflow-hidden">
                   <Image
-                    src="/BAG08141.jpg"
+                    src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/BAG08141.jpg"
                     alt="Beautiful spread"
                     fill
                     className="object-cover"
@@ -479,72 +479,28 @@ export default function Home() {
                   className="w-full"
                 >
                   <CarouselContent>
-                    <CarouselItem>
-                      <div className="aspect-[3/2] overflow-hidden rounded-xl shadow-2xl">
-                        <Image
-                          src="/community-outdoor.jpg"
-                          alt="Community gathering at Copper + Cloves"
-                          fill
-                          className="object-cover"
-                          sizes="(max-width: 768px) 100vw, 50vw"
-                        />
-                      </div>
-                    </CarouselItem>
-                    <CarouselItem>
-                      <div className="aspect-[3/2] overflow-hidden rounded-xl shadow-2xl">
-                        <Image
-                          src="/BAG00673.jpg"
-                          alt="Community event"
-                          fill
-                          className="object-cover"
-                          sizes="(max-width: 768px) 100vw, 50vw"
-                        />
-                      </div>
-                    </CarouselItem>
-                    <CarouselItem>
-                      <div className="aspect-[3/2] overflow-hidden rounded-xl shadow-2xl">
-                        <Image
-                          src="/BAG09529.jpg"
-                          alt="Community gathering"
-                          fill
-                          className="object-cover"
-                          sizes="(max-width: 768px) 100vw, 50vw"
-                        />
-                      </div>
-                    </CarouselItem>
-                    <CarouselItem>
-                      <div className="aspect-[3/2] overflow-hidden rounded-xl shadow-2xl">
-                        <Image
-                          src="/DSC06124.jpg"
-                          alt="Community connection"
-                          fill
-                          className="object-cover"
-                          sizes="(max-width: 768px) 100vw, 50vw"
-                        />
-                      </div>
-                    </CarouselItem>
-                    <CarouselItem>
-                      <div className="aspect-[3/2] overflow-hidden rounded-xl shadow-2xl">
-                        <Image
-                          src="/DSC06156.jpg"
-                          alt="Community together"
-                          fill
-                          className="object-cover"
-                          sizes="(max-width: 768px) 100vw, 50vw"
-                        />
-                      </div>
-                    </CarouselItem>
-                    <CarouselItem>
-                      <div className="aspect-[3/2] overflow-hidden rounded-xl shadow-2xl">
-                        <Image
-                          src="/A7401065.JPEG"
-                          alt="Community meal"
-                          fill
-                          className="object-cover"
-                          sizes="(max-width: 768px) 100vw, 50vw"
-                        />
-                      </div>
-                    </CarouselItem>
+                    {/* Photos from community events at The Studio, Domlur */}
+                    {[
+                      { src: "https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/A7406794_1_.jpg", alt: "Guests inside The Studio in Domlur" },
+                      { src: "https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/studio-events/BAG09544_1_.jpg", alt: "Crochet workshop at The Studio" },
+                      { src: "https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/studio-events/BAG09564.jpg", alt: "Card games at a Studio social" },
+                      { src: "https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/studio-events/BAG02912.jpg", alt: "Guests chatting at The Studio", position: "center 30%" },
+                      { src: "https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/BAG09529.jpg", alt: "Crochet circle at The Studio" },
+                    ].map((photo) => (
+                      <CarouselItem key={photo.src}>
+                        {/* "relative" is required: the fill image positions itself against this frame */}
+                        <div className="relative aspect-[3/2] overflow-hidden rounded-xl shadow-2xl">
+                          <Image
+                            src={photo.src}
+                            alt={photo.alt}
+                            fill
+                            className="object-cover"
+                            style={{ objectPosition: photo.position }}
+                            sizes="(max-width: 768px) 100vw, 50vw"
+                          />
+                        </div>
+                      </CarouselItem>
+                    ))}
                   </CarouselContent>
                 </Carousel>
               </div>
@@ -585,27 +541,27 @@ export default function Home() {
             <CarouselContent className="h-full ml-0">
               <CarouselItem className="pl-0 h-full basis-full">
                 <div className="relative h-[500px] lg:h-[600px] w-full">
-                  <Image src="/studio-general/FIT_P57.jpg" alt="Studio movement class" fill className="object-cover" />
+                  <Image src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/studio-general/FIT_P57.jpg" alt="Studio movement class" fill className="object-cover" />
                 </div>
               </CarouselItem>
               <CarouselItem className="pl-0 h-full basis-full">
                 <div className="relative h-[500px] lg:h-[600px] w-full">
-                  <Image src="/studio-general/Mat_Pilates_by_Physique_57.jpg" alt="Mat pilates session" fill className="object-cover" />
+                  <Image src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/studio-general/Mat_Pilates_by_Physique_57.jpg" alt="Mat pilates session" fill className="object-cover" />
                 </div>
               </CarouselItem>
               <CarouselItem className="pl-0 h-full basis-full">
                 <div className="relative h-[500px] lg:h-[600px] w-full">
-                  <Image src="/studio-general/DSC08847.jpg" alt="Wellness event at the studio" fill className="object-cover" />
+                  <Image src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/studio-general/DSC08847.jpg" alt="Wellness event at the studio" fill className="object-cover" />
                 </div>
               </CarouselItem>
               <CarouselItem className="pl-0 h-full basis-full">
                 <div className="relative h-[500px] lg:h-[600px] w-full">
-                  <Image src="/studio-general/C1360T01.jpg" alt="Studio space" fill className="object-cover" />
+                  <Image src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/studio-general/C1360T01.jpg" alt="Studio space" fill className="object-cover" />
                 </div>
               </CarouselItem>
               <CarouselItem className="pl-0 h-full basis-full">
                 <div className="relative h-[500px] lg:h-[600px] w-full">
-                  <Image src="/studio-general/C1373T01.jpg" alt="Movement studio" fill className="object-cover" />
+                  <Image src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/studio-general/C1373T01.jpg" alt="Movement studio" fill className="object-cover" />
                 </div>
               </CarouselItem>
             </CarouselContent>
@@ -705,7 +661,7 @@ export default function Home() {
               {/* Right Column: Image */}
               <div className="relative h-[325px] lg:h-[390px] rounded-lg overflow-hidden">
                 <Image
-                  src="/A7406782_2_.jpg"
+                  src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/A7406782_2_.jpg"
                   alt="Copper + Cloves pantry products"
                   fill
                   className="object-cover"
@@ -735,7 +691,7 @@ export default function Home() {
                 <Card className="overflow-hidden border-border hover:shadow-lg transition-shadow h-full">
                   <div className="aspect-[4/3] relative overflow-hidden">
                     <Image
-                      src="https://copperandcloves.com/wp-content/uploads/2020/08/8a0f7b89e524bdb05a21065a97d760a6-1.png"
+                      src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/lemon-coconut-cookies.jpg"
                       alt="Lemon Coconut Cookies"
                       fill
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
@@ -758,7 +714,7 @@ export default function Home() {
                 <Card className="overflow-hidden border-border hover:shadow-lg transition-shadow h-full">
                   <div className="aspect-[4/3] relative overflow-hidden">
                     <Image
-                      src="/Sarah_C_C_Subscription_Photoshoot_May_2024-22_1_.jpg"
+                      src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024-22_1_.jpg"
                       alt="Start By Slowing Down"
                       fill
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
@@ -781,7 +737,7 @@ export default function Home() {
                 <Card className="overflow-hidden border-border hover:shadow-lg transition-shadow h-full">
                   <div className="aspect-[4/3] relative overflow-hidden">
                     <Image
-                      src="https://copperandcloves.com/wp-content/uploads/2020/07/0371145292de0f8341535e3601ab5c1d-1.png"
+                      src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/breakfast-smoothie-bowl.jpg"
                       alt="Breakfast Smoothie Bowl"
                       fill
                       className="object-cover group-hover:scale-105 transition-transform duration-300"

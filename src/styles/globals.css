@@ -64,39 +64,6 @@
     --chart-4: #B8A38F;
     --chart-5: #F4EEE6;
   }
-
-  .dark {
-    --radius: 0.5rem;
-    --background: #232322;
-    --foreground: #F4EEE6;
-    --card: #305853;
-    --card-foreground: #F4EEE6;
-    --popover: #305853;
-    --popover-foreground: #F4EEE6;
-    --primary: #8E947A;
-    --primary-foreground: #FFFFFF;
-    --secondary: #305853;
-    --secondary-foreground: #FFFFFF;
-    --muted: #B8A38F;
-    --muted-foreground: #F4EEE6;
-    --accent: #8E947A;
-    --accent-foreground: #FFFFFF;
-    --copper: #C5A394;
-    --mushroom: #B8A38F;
-    --kale: #305853;
-    --sage: #8E947A;
-    --oat: #F4EEE6;
-    --destructive: #DC2626;
-    --destructive-foreground: #FFFFFF;
-    --border: #B8A38F;
-    --input: #B8A38F;
-    --ring: #8E947A;
-    --chart-1: #8E947A;
-    --chart-2: #305853;
-    --chart-3: #C5A394;
-    --chart-4: #B8A38F;
-    --chart-5: #F4EEE6;
-  }
 }
 
 @layer base {

@@ -10,7 +10,7 @@ export default function PeaSmash() {
       <SEO
         title="Pea Smash - The Notebook | Copper + Cloves"
         description="Give this a shot and it'll become a staple in your fridge. We just love it when you have something simple, delicious and versatile in the fridge that makes meal times easy."
-        image="https://copperandcloves.com/wp-content/uploads/2024/04/peasmash5-1.png"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/pea-smash.jpg"
       />
       <Navigation />
       <main className="min-h-screen bg-background">
@@ -40,7 +40,7 @@ export default function PeaSmash() {
 
           <div className="mb-12">
             <img
-              src="https://copperandcloves.com/wp-content/uploads/2024/04/peasmash5-1.png"
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/pea-smash.jpg"
               alt="Pea Smash"
               className="w-full h-auto rounded-lg"
             />

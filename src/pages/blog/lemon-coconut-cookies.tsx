@@ -12,7 +12,7 @@ export default function LemonCoconutCookies() {
       <SEO
         title="Lemon + Coconut Oatmeal Cookies | The Notebook"
         description="These cookies are full of flavour and whole ingredients – perfect for sharing with friends."
-        image="https://copperandcloves.com/wp-content/uploads/2020/08/8a0f7b89e524bdb05a21065a97d760a6-1.png"
+        image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/lemon-coconut-cookies.jpg"
       />
       <Navigation />
       <main>
@@ -62,7 +62,7 @@ export default function LemonCoconutCookies() {
 
             <div className="aspect-video rounded-lg overflow-hidden mb-12 shadow-xl">
               <img
-                src="https://copperandcloves.com/wp-content/uploads/2020/08/8a0f7b89e524bdb05a21065a97d760a6-1.png"
+                src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/lemon-coconut-cookies.jpg"
                 alt="Lemon + Coconut Oatmeal Cookies"
                 className="object-cover w-full h-full"
               />

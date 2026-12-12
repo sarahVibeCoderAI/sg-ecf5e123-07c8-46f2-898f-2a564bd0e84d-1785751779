@@ -66,7 +66,7 @@ export function Navigation() {
         <div className="flex h-20 items-center justify-between gap-8">
           <Link href="/" className="flex items-center gap-2 group">
             <Image 
-              src="/logo-horizontal.png" 
+              src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/logo-horizontal.png" 
               alt="Copper + Cloves" 
               width={250}
               height={50}

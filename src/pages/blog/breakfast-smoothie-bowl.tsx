@@ -62,7 +62,7 @@ export default function BreakfastSmoothieBowl() {
 
               <div className="aspect-video rounded-lg overflow-hidden">
                 <img
-                  src="https://copperandcloves.com/wp-content/uploads/2020/07/0371145292de0f8341535e3601ab5c1d-1.png"
+                  src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/breakfast-smoothie-bowl.jpg"
                   alt="Breakfast Smoothie Bowl"
                   className="w-full h-full object-cover"
                 />

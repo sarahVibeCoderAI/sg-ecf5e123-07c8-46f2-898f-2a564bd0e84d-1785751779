@@ -6,13 +6,13 @@ export function Footer() {
   return (
     <footer className="bg-background border-t border-border/50">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-16">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-16">
           {/* Column 1: Brand & Social */}
           <div className="space-y-6">
             <div className="space-y-4">
               <Link href="/" className="inline-block">
                 <Image 
-                  src="/logo-horizontal.png" 
+                  src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/logo-horizontal.png" 
                   alt="Copper + Cloves" 
                   width={250}
                   height={50}
@@ -98,33 +98,6 @@ export function Footer() {
               </li>
               <li className="text-sm text-foreground/70">
                 Domlur, Bangalore
-              </li>
-            </ul>
-          </div>
-
-          {/* Column 4: Legal Links */}
-          <div>
-            <h3 className="font-display text-lg font-semibold mb-4">Legal</h3>
-            <ul className="space-y-3">
-              <li>
-                <Link href="#" className="text-sm text-foreground/70 hover:text-primary transition-colors">
-                  Privacy Policy
-                </Link>
-              </li>
-              <li>
-                <Link href="#" className="text-sm text-foreground/70 hover:text-primary transition-colors">
-                  Terms & Conditions
-                </Link>
-              </li>
-              <li>
-                <Link href="#" className="text-sm text-foreground/70 hover:text-primary transition-colors">
-                  Refund & Cancellation
-                </Link>
-              </li>
-              <li>
-                <Link href="#" className="text-sm text-foreground/70 hover:text-primary transition-colors">
-                  Shipping Policy
-                </Link>
               </li>
             </ul>
           </div>

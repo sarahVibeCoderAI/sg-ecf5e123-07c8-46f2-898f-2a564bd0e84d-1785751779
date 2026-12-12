@@ -26,7 +26,7 @@ export default function Cafes() {
     address: "549A, 9th A Main Rd, Hoysala Nagar, Indiranagar, Bengaluru, Karnataka 560038",
     hours: "Monday: 11:30am – 8:00pm | Tuesday – Thursday: 9:30am – 8:00pm | Friday – Sunday: 9:30am – 8:30pm",
     phone: "+91 8904293030",
-    image: "/c_c_cafe_4_.jpg",
+    image: "https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/c_c_cafe_4_.jpg",
     amenities: ["Dine-in", "Takeaway", "Pet Friendly", "Bookstore", "Boutique Shopping", "Garden Seating", "Indoor Seating"],
     deliveryRadius: "3km delivery radius",
     mapsUrl: "https://maps.app.goo.gl/HxsBbogFjbZVSEpK7",
@@ -38,7 +38,7 @@ export default function Cafes() {
     address: "4, Walton Rd, Good Earth, off Lavelle Road, Ashok Nagar, Bengaluru, Karnataka 560001",
     hours: "Monday – Sunday: 9:00am – 8:00pm",
     phone: "+91 8792194527",
-    image: "/raj_11_of_23_.jpg",
+    image: "https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/raj_11_of_23_.jpg",
     amenities: ["Garden Seating", "Indoor Seating", "Takeaway", "Pet Friendly", "Dine In", "Boutique Shopping"],
     deliveryRadius: "3km delivery radius",
     mapsUrl: "https://maps.app.goo.gl/uYJyXegy1MTPichcA",
@@ -50,7 +50,7 @@ export default function Cafes() {
     address: "4th Floor, 167, 2nd Stage, 2nd Cross, Shankarnag Rd, Domlur, Bengaluru, Karnataka 560071",
     hours: "Monday – Sunday: 9:00am – 8:00pm",
     phone: "+91 9008426703",
-    image: "/A7406794_1_.jpg",
+    image: "https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/A7406794_1_.jpg",
     amenities: ["Workout Studio", "Dine-in", "Take Away", "Co-working Friendly", "Indoor Seating", "Natural Light", "Solo Friendly"],
     deliveryRadius: "3km delivery radius",
     mapsUrl: "https://maps.app.goo.gl/DQs1BRv2DzSW1uN59",
@@ -74,7 +74,7 @@ export default function Cafes() {
               {/* Large hero image - top left, 2x2 */}
               <div className="col-span-2 row-span-2 relative">
                 <Image
-                  src="/DSC04391.jpeg"
+                  src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/DSC04391.jpeg"
                   alt="Copper + Cloves food"
                   fill
                   className="object-cover"
@@ -85,7 +85,7 @@ export default function Cafes() {
               {/* Top right - stacked */}
               <div className="relative">
                 <Image
-                  src="/IMG_8074_1_.JPG"
+                  src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/IMG_8074_1_.JPG"
                   alt="Fresh dishes"
                   fill
                   className="object-cover"
@@ -94,7 +94,7 @@ export default function Cafes() {
               </div>
               <div className="relative">
                 <Image
-                  src="/c_c_cafe_42_.jpg"
+                  src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/c_c_cafe_42_.jpg"
                   alt="Artisan coffee"
                   fill
                   className="object-cover"
@@ -105,7 +105,7 @@ export default function Cafes() {
               {/* Middle right */}
               <div className="col-span-2 relative">
                 <Image
-                  src="/DSC04320.jpeg"
+                  src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/DSC04320.jpeg"
                   alt="Colorful brunch"
                   fill
                   className="object-cover"
@@ -116,7 +116,7 @@ export default function Cafes() {
               {/* Bottom row */}
               <div className="relative h-full overflow-hidden rounded-lg">
                 <Image
-                  src="/IMG_5274.jpeg"
+                  src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/IMG_5274.jpeg"
                   alt="Cafe interior detail"
                   fill
                   className="object-cover"
@@ -125,7 +125,7 @@ export default function Cafes() {
               </div>
               <div className="relative">
                 <Image
-                  src="/DSC08534.jpg"
+                  src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/DSC08534.jpg"
                   alt="Brunch spread"
                   fill
                   className="object-cover"
@@ -134,7 +134,7 @@ export default function Cafes() {
               </div>
               <div className="col-span-2 relative">
                 <Image
-                  src="/A7406787.jpg"
+                  src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/A7406787.jpg"
                   alt="Menu highlights"
                   fill
                   className="object-cover"
@@ -323,7 +323,7 @@ export default function Cafes() {
         {/* Community Pillar Section - Full Bleed */}
         <section className="relative w-full h-[50vh] lg:h-[60vh] overflow-hidden">
           <Image
-            src="/raj_17_compressed.jpg"
+            src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/raj_17_compressed.jpg"
             alt="Community at Copper + Cloves"
             fill
             className="object-cover"
@@ -477,7 +477,7 @@ export default function Cafes() {
                     <CarouselItem>
                       <div className="aspect-[4/3] relative overflow-hidden">
                         <Image
-                          src="/Indiranagar-events/c_c_cafe_7_.jpg"
+                          src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Indiranagar-events/c_c_cafe_7_.jpg"
                           alt="Indiranagar community event"
                           fill
                           className="object-cover" />
@@ -487,7 +487,7 @@ export default function Cafes() {
                     <CarouselItem>
                       <div className="aspect-[4/3] relative overflow-hidden">
                         <Image
-                          src="/Indiranagar-events/IMG_3706.jpeg"
+                          src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Indiranagar-events/IMG_3706.jpeg"
                           alt="Indiranagar gathering"
                           fill
                           className="object-cover" />
@@ -497,7 +497,7 @@ export default function Cafes() {
                     <CarouselItem>
                       <div className="aspect-[4/3] relative overflow-hidden">
                         <Image
-                          src="/Indiranagar-events/IMG_4524.jpeg"
+                          src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Indiranagar-events/IMG_4524.jpeg"
                           alt="Indiranagar cafe space"
                           fill
                           className="object-cover" />
@@ -507,7 +507,7 @@ export default function Cafes() {
                     <CarouselItem>
                       <div className="aspect-[4/3] relative overflow-hidden">
                         <Image
-                          src="/Indiranagar-events/IMG_25612023Raj_Kashyap.JPG"
+                          src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Indiranagar-events/IMG_25612023Raj_Kashyap.JPG"
                           alt="Indiranagar reading social"
                           fill
                           className="object-cover" />
@@ -534,7 +534,7 @@ export default function Cafes() {
                     <CarouselItem>
                       <div className="aspect-[4/3] relative overflow-hidden">
                         <Image
-                          src="/lavelle-road/raj_3_of_23_.jpg"
+                          src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/lavelle-road/raj_3_of_23_.jpg"
                           alt="Lavelle Road outdoor seating"
                           fill
                           className="object-cover" />
@@ -544,7 +544,7 @@ export default function Cafes() {
                     <CarouselItem>
                       <div className="aspect-[4/3] relative overflow-hidden">
                         <Image
-                          src="/lavelle-road/raj_17_of_23_.jpg"
+                          src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/lavelle-road/raj_17_of_23_.jpg"
                           alt="Lavelle Road cafe interior"
                           fill
                           className="object-cover" />
@@ -554,7 +554,7 @@ export default function Cafes() {
                     <CarouselItem>
                       <div className="aspect-[4/3] relative overflow-hidden">
                         <Image
-                          src="/lavelle-road/raj_23_of_23_.jpg"
+                          src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/lavelle-road/raj_23_of_23_.jpg"
                           alt="Lavelle Road garden"
                           fill
                           className="object-cover" />
@@ -564,7 +564,7 @@ export default function Cafes() {
                     <CarouselItem>
                       <div className="aspect-[4/3] relative overflow-hidden">
                         <Image
-                          src="/lavelle-road/dog_at_lavelle.jpeg"
+                          src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/lavelle-road/dog_at_lavelle.jpeg"
                           alt="Dog friendly at Lavelle Road"
                           fill
                           className="object-cover" />
@@ -591,7 +591,7 @@ export default function Cafes() {
                     <CarouselItem>
                       <div className="aspect-[4/3] relative overflow-hidden">
                         <Image
-                          src="/studio-events/BAG02912.jpg"
+                          src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/studio-events/BAG02912.jpg"
                           alt="Domlur Studio"
                           fill
                           className="object-cover" />
@@ -601,7 +601,7 @@ export default function Cafes() {
                     <CarouselItem>
                       <div className="aspect-[4/3] relative overflow-hidden">
                         <Image
-                          src="/studio-events/BAG09564.jpg"
+                          src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/studio-events/BAG09564.jpg"
                           alt="Domlur workshops"
                           fill
                           className="object-cover" />
@@ -611,7 +611,7 @@ export default function Cafes() {
                     <CarouselItem>
                       <div className="aspect-[4/3] relative overflow-hidden">
                         <Image
-                          src="/studio-events/BAG09544_1_.jpg"
+                          src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/studio-events/BAG09544_1_.jpg"
                           alt="Domlur movement session"
                           fill
                           className="object-cover" />
@@ -621,7 +621,7 @@ export default function Cafes() {
                     <CarouselItem>
                       <div className="aspect-[4/3] relative overflow-hidden">
                         <Image
-                          src="/studio-events/C1373T01.jpg"
+                          src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/studio-events/C1373T01.jpg"
                           alt="Domlur creative space"
                           fill
                           className="object-cover" />
@@ -631,7 +631,7 @@ export default function Cafes() {
                     <CarouselItem>
                       <div className="aspect-[4/3] relative overflow-hidden">
                         <Image
-                          src="/studio-events/C1425T01_2_.jpg"
+                          src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/studio-events/C1425T01_2_.jpg"
                           alt="Domlur community gathering"
                           fill
                           className="object-cover" />
@@ -655,7 +655,7 @@ export default function Cafes() {
             {/* Community Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center mt-12 max-w-2xl mx-auto">
               <Button asChild size="lg" className="bg-copper hover:bg-copper/90 text-white">
-                <a href="#" target="_blank" rel="noopener noreferrer">
+                <a href="https://chat.whatsapp.com/FMu0HIKYBhyHqOI1qzkbQz?s=cl&p=i&ilr=0&amv=0" target="_blank" rel="noopener noreferrer">
                   Join Our WhatsApp Community
                 </a>
               </Button>
