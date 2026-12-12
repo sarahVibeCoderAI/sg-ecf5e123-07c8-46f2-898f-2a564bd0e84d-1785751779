@@ -49,6 +49,15 @@ const config: Config = {
         oat: "var(--oat)",
         copper: "var(--copper)",
         mushroom: "var(--mushroom)",
+        // Same brand colours as plain hex, so opacity modifiers work (text-brand-kale/60).
+        // The var() versions above silently ignore "/60".
+        brand: {
+          kale: "#305853",
+          oat: "#F4EEE6",
+          copper: "#C5A394",
+          sage: "#8E947A",
+          mushroom: "#B8A38F",
+        },
         destructive: {
           DEFAULT: "var(--destructive)",
           foreground: "var(--destructive-foreground)",
