@@ -91,16 +91,19 @@ export function Footer() {
           {/* Column 3: Our Locations */}
           <div>
             <h3 className="font-display text-lg font-semibold mb-1.5 md:mb-2.5">Our Locations</h3>
+            {/* Each one opens the Our Cafés page at that café's card */}
             <ul>
-              <li className="py-2.5 text-sm text-foreground/70 md:py-1.5 md:touch:py-2.5">
-                Indiranagar, Bangalore
-              </li>
-              <li className="py-2.5 text-sm text-foreground/70 md:py-1.5 md:touch:py-2.5">
-                Lavelle Road, Bangalore
-              </li>
-              <li className="py-2.5 text-sm text-foreground/70 md:py-1.5 md:touch:py-2.5">
-                Domlur, Bangalore
-              </li>
+              {[
+                { id: "indiranagar", label: "Indiranagar, Bangalore" },
+                { id: "lavelle-road", label: "Lavelle Road, Bangalore" },
+                { id: "domlur", label: "Domlur, Bangalore" },
+              ].map(({ id, label }) => (
+                <li key={id}>
+                  <Link href={`/cafes#${id}`} className="block py-2.5 text-sm text-foreground/70 hover:text-primary transition-colors md:py-1.5 md:touch:py-2.5">
+                    {label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
         </div>
