@@ -1,16 +1,19 @@
 import { SEO } from "@/components/SEO";
+import { journalPostMeta, type JournalPostSEO } from "@/lib/schema-journal";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowLeft, Clock, Users } from "lucide-react";
 
-export default function BreakfastSmoothieBowl() {
+export default function BreakfastSmoothieBowl({ seo }: { seo: JournalPostSEO }) {
   return (
     <>
       <SEO
         title="Breakfast Smoothie Bowl | The Notebook - Copper + Cloves"
+        {...seo}
         description="Dessert for breakfast? Yas! This is our favourite type of smoothie bowl for breakfast- the cold brew gives you that caffeine kick! Rich in antioxidants from raw cacao and full of fibre."
       />
       <Navigation />
@@ -60,11 +63,14 @@ export default function BreakfastSmoothieBowl() {
                 </p>
               </div>
 
-              <div className="aspect-video rounded-lg overflow-hidden">
-                <img
+              <div className="relative aspect-video rounded-lg overflow-hidden">
+                <Image
                   src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/breakfast-smoothie-bowl.jpg"
                   alt="Breakfast Smoothie Bowl"
-                  className="w-full h-full object-cover"
+                  fill
+                  priority
+                  sizes="(max-width: 896px) 100vw, 896px"
+                  className="object-cover"
                 />
               </div>
 
@@ -194,3 +200,6 @@ export default function BreakfastSmoothieBowl() {
     </>
   );
 }
+
+// Search and AI data for this post (title, date, recipe details), prepared when the site is built
+export const getStaticProps = () => ({ props: { seo: journalPostMeta("breakfast-smoothie-bowl") } });

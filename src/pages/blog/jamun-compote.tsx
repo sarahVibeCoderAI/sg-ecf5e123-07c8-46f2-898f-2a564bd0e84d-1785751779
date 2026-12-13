@@ -1,14 +1,17 @@
 import { SEO } from "@/components/SEO";
+import { journalPostMeta, type JournalPostSEO } from "@/lib/schema-journal";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Clock, Users } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 
-export default function JamunCompote() {
+export default function JamunCompote({ seo }: { seo: JournalPostSEO }) {
   return (
     <>
       <SEO
         title="Jamun Compote - The Notebook | Copper + Cloves"
+        {...seo}
         description="Summers bring mangoes and when they go, they leave us with jamuns. This jamun compote helps to extend the season."
         image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/jamun-compote.jpg"
       />
@@ -17,7 +20,7 @@ export default function JamunCompote() {
         <article className="container mx-auto max-w-4xl px-4 py-12">
           <Link
             href="/blog"
-            className="inline-flex items-center text-sm text-muted-foreground hover:text-foreground mb-8"
+            className="-mt-2.5 mb-6 inline-flex items-center py-2.5 text-sm text-muted-foreground hover:text-foreground"
           >
             ← Back to The Notebook
           </Link>
@@ -39,9 +42,13 @@ export default function JamunCompote() {
           </header>
 
           <div className="mb-12">
-            <img
+            <Image
               src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/jamun-compote.jpg"
               alt="Jamun Compote"
+              width={1500}
+              height={1500}
+              priority
+              sizes="(max-width: 896px) 100vw, 896px"
               className="w-full h-auto rounded-lg"
             />
           </div>
@@ -107,3 +114,6 @@ export default function JamunCompote() {
     </>
   );
 }
+
+// Search and AI data for this post (title, date, recipe details), prepared when the site is built
+export const getStaticProps = () => ({ props: { seo: journalPostMeta("jamun-compote") } });

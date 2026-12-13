@@ -1,4 +1,5 @@
 import { SEO } from "@/components/SEO";
+import { journalPostMeta, type JournalPostSEO } from "@/lib/schema-journal";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -6,11 +7,12 @@ import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
-export default function AvocadoLimeCheesecake() {
+export default function AvocadoLimeCheesecake({ seo }: { seo: JournalPostSEO }) {
   return (
     <>
       <SEO
         title="Avocado Lime Vegan Cheesecake | The Notebook"
+        {...seo}
         description="This no-bake cheesecake is super easy to make and packed full of healthy fats and antioxidants. Perfect for when you have people coming over- it's the kind of dessert that leaves an impression!"
         image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/avocado-lime-cheesecake.jpg"
       />
@@ -178,3 +180,6 @@ export default function AvocadoLimeCheesecake() {
     </>
   );
 }
+
+// Search and AI data for this post (title, date, recipe details), prepared when the site is built
+export const getStaticProps = () => ({ props: { seo: journalPostMeta("avocado-lime-cheesecake") } });

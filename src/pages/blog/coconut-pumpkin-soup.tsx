@@ -1,4 +1,5 @@
 import { SEO } from "@/components/SEO";
+import { journalPostMeta, type JournalPostSEO } from "@/lib/schema-journal";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -6,11 +7,12 @@ import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
-export default function CoconutPumpkinSoup() {
+export default function CoconutPumpkinSoup({ seo }: { seo: JournalPostSEO }) {
   return (
     <>
       <SEO
         title="One-pot Coconut Pumpkin Soup | The Notebook"
+        {...seo}
         description="Simmering vegetables with fragrant spices altogether in one pot makes an easy and hassle-free comforting dinner. This filling soup has a creamy texture with deep flavours."
         image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/coconut-pumpkin-soup.jpg"
       />
@@ -222,3 +224,6 @@ export default function CoconutPumpkinSoup() {
     </>
   );
 }
+
+// Search and AI data for this post (title, date, recipe details), prepared when the site is built
+export const getStaticProps = () => ({ props: { seo: journalPostMeta("coconut-pumpkin-soup") } });

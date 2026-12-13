@@ -1,14 +1,17 @@
 import { SEO } from "@/components/SEO";
+import { journalPostMeta, type JournalPostSEO } from "@/lib/schema-journal";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Clock, Users } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 
-export default function VeganBountyBars() {
+export default function VeganBountyBars({ seo }: { seo: JournalPostSEO }) {
   return (
     <>
       <SEO
         title="Vegan 'bounty' Bars - The Notebook | Copper + Cloves"
+        {...seo}
         description="Do you remember Bounty bars? We decided to make a vegan and healthier version of this classic, using local, Indian ingredients."
         image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/vegan-bounty-bars.jpg"
       />
@@ -17,7 +20,7 @@ export default function VeganBountyBars() {
         <article className="container mx-auto max-w-4xl px-4 py-12">
           <Link
             href="/blog"
-            className="inline-flex items-center text-sm text-muted-foreground hover:text-foreground mb-8"
+            className="-mt-2.5 mb-6 inline-flex items-center py-2.5 text-sm text-muted-foreground hover:text-foreground"
           >
             ← Back to The Notebook
           </Link>
@@ -39,9 +42,13 @@ export default function VeganBountyBars() {
           </header>
 
           <div className="mb-12">
-            <img
+            <Image
               src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/vegan-bounty-bars.jpg"
               alt="Vegan 'bounty' Bars"
+              width={1500}
+              height={1500}
+              priority
+              sizes="(max-width: 896px) 100vw, 896px"
               className="w-full h-auto rounded-lg"
             />
           </div>
@@ -114,3 +121,6 @@ export default function VeganBountyBars() {
     </>
   );
 }
+
+// Search and AI data for this post (title, date, recipe details), prepared when the site is built
+export const getStaticProps = () => ({ props: { seo: journalPostMeta("vegan-bounty-bars") } });

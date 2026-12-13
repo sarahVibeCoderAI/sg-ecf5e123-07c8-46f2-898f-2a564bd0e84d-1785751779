@@ -1,16 +1,19 @@
 import { SEO } from "@/components/SEO";
+import { journalPostMeta, type JournalPostSEO } from "@/lib/schema-journal";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowLeft, Clock, Users } from "lucide-react";
 
-export default function LemonCoconutCookies() {
+export default function LemonCoconutCookies({ seo }: { seo: JournalPostSEO }) {
   return (
     <>
       <SEO
         title="Lemon + Coconut Oatmeal Cookies | The Notebook"
+        {...seo}
         description="These cookies are full of flavour and whole ingredients – perfect for sharing with friends."
         image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/lemon-coconut-cookies.jpg"
       />
@@ -60,11 +63,14 @@ export default function LemonCoconutCookies() {
               </div>
             </header>
 
-            <div className="aspect-video rounded-lg overflow-hidden mb-12 shadow-xl">
-              <img
+            <div className="relative aspect-video rounded-lg overflow-hidden mb-12 shadow-xl">
+              <Image
                 src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/lemon-coconut-cookies.jpg"
                 alt="Lemon + Coconut Oatmeal Cookies"
-                className="object-cover w-full h-full"
+                fill
+                priority
+                sizes="(max-width: 896px) 100vw, 896px"
+                className="object-cover"
               />
             </div>
 
@@ -250,7 +256,8 @@ export default function LemonCoconutCookies() {
             </div>
 
             <footer className="pt-12 border-t border-border">
-              <div className="flex items-center justify-between">
+              {/* Stacked full-width on phones, where side by side they ran off the screen */}
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                 <Button asChild variant="outline" className="border-sage text-sage hover:bg-sage hover:text-white">
                   <Link href="/blog">
                     <ArrowLeft className="mr-2 h-4 w-4" />
@@ -271,3 +278,6 @@ export default function LemonCoconutCookies() {
     </>
   );
 }
+
+// Search and AI data for this post (title, date, recipe details), prepared when the site is built
+export const getStaticProps = () => ({ props: { seo: journalPostMeta("lemon-coconut-cookies") } });

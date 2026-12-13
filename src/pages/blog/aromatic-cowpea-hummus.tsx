@@ -1,4 +1,5 @@
 import { SEO } from "@/components/SEO";
+import { journalPostMeta, type JournalPostSEO } from "@/lib/schema-journal";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -6,11 +7,12 @@ import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
-export default function AromaticCowpeaHummus() {
+export default function AromaticCowpeaHummus({ seo }: { seo: JournalPostSEO }) {
   return (
     <>
       <SEO
         title="Aromatic Cowpea Hummus | The Notebook"
+        {...seo}
         description="This is a little twist on classic hummus- we swapped chickpeas for cowpeas, or lobia, a widely available pulse in India that is a powerhouse of nutrition."
         image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/aromatic-cowpea-hummus.jpg"
       />
@@ -215,3 +217,6 @@ export default function AromaticCowpeaHummus() {
     </>
   );
 }
+
+// Search and AI data for this post (title, date, recipe details), prepared when the site is built
+export const getStaticProps = () => ({ props: { seo: journalPostMeta("aromatic-cowpea-hummus") } });

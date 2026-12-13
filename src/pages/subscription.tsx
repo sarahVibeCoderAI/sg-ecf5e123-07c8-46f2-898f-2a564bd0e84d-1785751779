@@ -1,4 +1,6 @@
 import { SEO } from "@/components/SEO";
+import { faqNode, subscriptionNode } from "@/lib/schema";
+import { faqCategories } from "@/lib/subscription-faq";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -27,114 +29,20 @@ export default function Subscription() {
     setOpenFaq(openFaq === id ? null : id);
   };
 
-  const faqCategories = {
-    delivery: {
-      label: "Delivery & Radiuses",
-      questions: [
-        {
-          id: "delivery-1",
-          question: "Can I choose when and where my meals are delivered?",
-          answer: "Yes. Choose from morning, lunchtime or evening delivery, and nominate up to two delivery addresses—perfect if you split your week between home and the office."
-        },
-        {
-          id: "delivery-2",
-          question: "Can I receive multiple meals in one delivery?",
-          answer: "Yes. Many subscribers choose to receive several meals in a single delivery, making it easy to stock the fridge for the day or even the next few days."
-        },
-        {
-          id: "delivery-3",
-          question: "Can I collect my meals instead of paying for delivery?",
-          answer: "Yes. You're welcome to collect your meals from our cloud kitchen or any of our three Copper + Cloves cafés. We'll coordinate the most convenient collection point for you, and you'll avoid paying delivery charges."
-        },
-        {
-          id: "delivery-4",
-          question: "How are delivery charges calculated?",
-          answer: "Delivery charges vary depending on where you live and are calculated based on your delivery area. You'll be able to see the applicable delivery charges when you sign up."
-        },
-        {
-          id: "delivery-5",
-          question: "Which areas of Bangalore do you deliver to?",
-          answer: "Our core delivery network covers Indiranagar, Domlur, CV Raman Nagar, Cambridge Layout, Ulsoor, the Central Business District, Lavelle Road and many surrounding neighbourhoods.\n\nWe also deliver to areas including Koramangala, Frazer Town, Cooke Town and Cox Town through our delivery partners.\n\nIf you're outside our delivery area, you're always welcome to collect your meals from our cloud kitchen or one of our cafés."
-        },
-        {
-          id: "delivery-6",
-          question: "Do you deliver outside Bangalore?",
-          answer: "Not at the moment. We're currently focused on serving Bangalore and doing it exceptionally well.\n\nIf you'd love to see Copper + Cloves in your city, we'd love to hear from you. Visit our Contact page and let us know where you'd like us to open next."
-        }
-      ]
-    },
-    food: {
-      label: "Food, Nutrition & Sourcing",
-      questions: [
-        {
-          id: "food-1",
-          question: "What makes the Copper + Cloves meal subscription different?",
-          answer: "This isn't typical meal prep. Every week you'll enjoy a new menu inspired by cafés around the world, with fresh breakfasts, salads, warm bowls, snacks and protein shakes made from scratch using seasonal ingredients. It's healthy food you'll genuinely look forward to eating."
-        },
-        {
-          id: "food-2",
-          question: "What kind of food can I expect?",
-          answer: "Each day you'll have a choice of a breakfast, salad and warm bowl, with a weekly menu inspired by cuisines from around the world. Think Korean Bibimbap, Moroccan grain bowls, Mediterranean salads and nourishing Indian favourites, alongside protein shakes, snacks and fresh juices."
-        },
-        {
-          id: "food-3",
-          question: "Is the menu the same every week?",
-          answer: "No. Our menu changes every week using seasonal ingredients, so there's always something new to discover while keeping your meals balanced and varied."
-        },
-        {
-          id: "food-4",
-          question: "Can you cater for dietary requirements or allergies?",
-          answer: "We can easily accommodate gluten-free meals and simple ingredient exclusions, such as removing mushrooms.\n\nOur meal subscription is designed as a thoughtfully curated weekly menu rather than a fully customised meal plan. Because of this, we're not the best fit for highly specialised diets, complex medical nutrition plans or customers with multiple severe allergies.\n\nIf you have a straightforward dietary requirement, please get in touch before subscribing—we're always happy to let you know whether our meal subscription is the right fit for you."
-        }
-      ]
-    },
-    flexibility: {
-      label: "Pausing, Changes & Flexibility",
-      questions: [
-        {
-          id: "flex-1",
-          question: "How does the subscription work?",
-          answer: "Choose a credit package and use your credits however you'd like.\n\n• 1 credit = Any meal\n• 0.5 credits = Protein shakes, snacks and beverages\n\nEvery Friday you'll receive a new menu for the following week. Simply choose your meals, select your delivery days and we'll take care of the rest."
-        },
-        {
-          id: "flex-2",
-          question: "Can I try the subscription before committing?",
-          answer: "Yes. Our Trial Pack includes three meals for ₹999, including delivery, so you can experience the food, portion sizes and service before choosing a credit package."
-        },
-        {
-          id: "flex-3",
-          question: "Can I pause my subscription if I'm travelling?",
-          answer: "Absolutely. If you're travelling, simply let us know in advance and we'll pause your subscription while you're away. When you're back, we'll resume it from where you left off. Your credits are valid for 35 days, giving you plenty of flexibility."
-        }
-      ]
-    },
-    pricing: {
-      label: "Pricing & Payment",
-      questions: [
-        {
-          id: "pricing-1",
-          question: "How is this different from ordering on Swiggy or Zomato?",
-          answer: "Our meal subscription removes the daily decision of what to eat—and the habit of reaching for your phone every lunchtime. Instead of ordering meal by meal, you'll plan your week in advance from an exclusive subscriber menu, with fresh meals ready exactly when you need them. It's a simpler, more consistent way to eat well."
-        },
-        {
-          id: "pricing-2",
-          question: "What forms of payment do you accept?",
-          answer: "We accept all major credit cards, debit cards, UPI, and net banking."
-        },
-        {
-          id: "pricing-3",
-          question: "Are there any setup or cancellation fees?",
-          answer: "No. There are no setup or cancellation fees."
-        }
-      ]
-    }
-  };
+  // The FAQ questions and answers live in src/lib/subscription-faq.ts
 
   return (
     <>
       <SEO
-        title="Meal Subscription - Copper + Cloves"
-        description="Hyper-local plant-based meal subscriptions delivered fresh to your door in Bangalore. Choose your weekly meals from globally-inspired menus."
+        title="Healthy Plant-Based Meal Subscription in Bangalore | Copper + Cloves"
+        description="Fresh, 100% plant-based meals delivered across Bangalore. Choose your meals every week and pay with flexible credits from ₹7,999, or try 3 meals for ₹999."
+        jsonLd={[
+          subscriptionNode(),
+          faqNode(
+            "/subscription",
+            Object.values(faqCategories).flatMap((c) => c.questions.map(({ question, answer }) => ({ question, answer }))),
+          ),
+        ]}
       />
 
       {/* Trust Bar */}
@@ -222,7 +130,9 @@ export default function Subscription() {
               </p>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-6 items-start">
+            {/* Newspaper-style columns, so the long review doesn't leave gaps beside the short ones:
+                one column on phones, two on tablets, three on desktop */}
+            <div className="columns-1 gap-6 md:columns-2 lg:columns-3 [&>*]:mb-6 [&>*]:break-inside-avoid">
               <Card className="bg-card border-border">
                 <CardContent className="p-6 space-y-4">
                   <p className="text-sm text-foreground/70 leading-relaxed">
@@ -248,7 +158,7 @@ export default function Subscription() {
               </Card>
             </div>
 
-            <div className="text-center mt-8">
+            <div className="text-center mt-2">
               <Button asChild size="lg" className="bg-sage hover:bg-sage/90 text-white">
                 <a
                   href="https://www.google.com/maps/place/Healthy+Meal+Subscription+%2B+Delivery+by+Copper+%2B+Cloves/@12.9639476,77.6357571,17z/data=!3m1!5s0x3bae141c76fe09fd:0x89461a77a9c3fce0!4m8!3m7!1s0x3bae1523f855b2e1:0xcb130a860beec0d7!8m2!3d12.9639476!4d77.638332!9m1!1b1!16s%2Fg%2F11twzdjlwz?entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D"
@@ -338,8 +248,9 @@ export default function Subscription() {
             </div>
 
             {/* Photo Carousel */}
-            <div className="overflow-x-auto pb-4 -mx-4 px-4">
-              <div className="flex gap-4 min-w-max">
+            {/* Swipeable on phones and tablets; each photo settles in place */}
+            <div className="overflow-x-auto pb-4 -mx-4 px-4 snap-x snap-mandatory scroll-px-4 overscroll-x-contain">
+              <div className="flex gap-4 min-w-max [&>*]:snap-start">
                 <div className="relative w-80 h-80 rounded-xl overflow-hidden flex-shrink-0">
                   <Image
                     src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024-47.jpg"
@@ -466,7 +377,7 @@ export default function Subscription() {
               <h2 className="font-display text-3xl lg:text-4xl font-light mb-6">
                 Why Copper + Cloves?
               </h2>
-              <p className="text-xs lg:text-sm text-foreground/80 leading-relaxed mb-8 italic">
+              <p className="text-sm text-foreground/80 leading-relaxed mb-8 italic">
                 Everything we make is designed to help you eat well without compromising on flavour, quality or convenience.
               </p>
               <div className="max-w-2xl mx-auto text-left space-y-3">
@@ -532,7 +443,8 @@ export default function Subscription() {
             </div>
 
             {/* Pricing Cards */}
-            <div className="grid grid-cols-1 lg:grid-cols-4 gap-4 max-w-7xl mx-auto mb-4">
+            {/* 2 x 2 on tablets instead of four full-width cards */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-7xl mx-auto mb-4">
               <Card className="bg-card border-2 border-sage">
                 <CardContent className="p-6 text-center space-y-3">
                   <h3 className="font-display text-xl font-semibold">Weekday Essentials</h3>
@@ -661,12 +573,17 @@ export default function Subscription() {
               ))}
             </div>
 
-            {/* Accordion Questions */}
+            {/* Accordion Questions. Every tab's questions and answers are in the page (closed ones are
+                just hidden), so Google and AI assistants can read all of them. */}
             <div className="space-y-0 bg-card rounded-xl overflow-hidden border border-border">
-              {faqCategories[activeTab as keyof typeof faqCategories].questions.map((faq, index) => (
+              {Object.entries(faqCategories).map(([key, category]) => (
+              <div key={key} hidden={activeTab !== key}>
+              {category.questions.map((faq, index) => (
                 <div key={faq.id} className={index !== 0 ? "border-t border-border" : ""}>
                   <button
                     onClick={() => toggleFaq(faq.id)}
+                    aria-expanded={openFaq === faq.id}
+                    aria-controls={`${faq.id}-answer`}
                     className="w-full px-6 py-5 flex justify-between items-start gap-4 text-left hover:bg-muted/50 transition-colors normal-case faq-question"
                   >
                     <span className="font-display text-base lg:text-lg font-medium pr-4 leading-relaxed">
@@ -678,12 +595,16 @@ export default function Subscription() {
                       +
                     </span>
                   </button>
-                  {openFaq === faq.id && (
-                    <div className="px-6 pb-6 pt-2 text-sm text-foreground/70 leading-relaxed whitespace-pre-line animate-in fade-in slide-in-from-top-2 duration-200">
-                      {faq.answer}
-                    </div>
-                  )}
+                  <div
+                    id={`${faq.id}-answer`}
+                    hidden={openFaq !== faq.id}
+                    className="px-6 pb-6 pt-2 text-sm text-foreground/70 leading-relaxed whitespace-pre-line animate-in fade-in slide-in-from-top-2 duration-200"
+                  >
+                    {faq.answer}
+                  </div>
                 </div>
+              ))}
+              </div>
               ))}
             </div>
 

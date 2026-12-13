@@ -1,4 +1,5 @@
 import { SEO } from "@/components/SEO";
+import { journalPostMeta, type JournalPostSEO } from "@/lib/schema-journal";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -6,11 +7,12 @@ import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
-export default function ChocolateDippedBananaSkewers() {
+export default function ChocolateDippedBananaSkewers({ seo }: { seo: JournalPostSEO }) {
   return (
     <>
       <SEO
         title="Chocolate Dipped Banana + Almond Butter Skewers | The Notebook"
+        {...seo}
         description="These skewers are healthy, easy to make treats! Kids love them and it's fun to get them involved in making them too."
         image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/chocolate-dipped-banana-skewers.jpg"
       />
@@ -176,3 +178,6 @@ export default function ChocolateDippedBananaSkewers() {
     </>
   );
 }
+
+// Search and AI data for this post (title, date, recipe details), prepared when the site is built
+export const getStaticProps = () => ({ props: { seo: journalPostMeta("chocolate-dipped-banana-skewers") } });

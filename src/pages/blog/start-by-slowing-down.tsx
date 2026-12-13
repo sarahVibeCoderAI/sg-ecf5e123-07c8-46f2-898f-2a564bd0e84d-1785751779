@@ -1,15 +1,17 @@
 import { SEO } from "@/components/SEO";
+import { journalPostMeta, type JournalPostSEO } from "@/lib/schema-journal";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
-export default function StartBySlowingDown() {
+export default function StartBySlowingDown({ seo }: { seo: JournalPostSEO }) {
   return (
     <>
       <SEO
         title="Start by Slowing Down — Mindful Eating Part 1 | Copper + Cloves"
+        {...seo}
         description="Before we ever talk about what to eat, there is a quieter, more powerful place to begin — the simple act of eating slowly, and actually being there while you do it."
         image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/Sarah_C_C_Subscription_Photoshoot_May_2024-22_1_.jpg"
       />
@@ -18,7 +20,7 @@ export default function StartBySlowingDown() {
         <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-2 text-primary hover:text-primary/80 transition-colors mb-8 group"
+            className="-mt-2.5 mb-6 inline-flex items-center gap-2 py-2.5 text-primary hover:text-primary/80 transition-colors group"
           >
             <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
             Back to The Notebook
@@ -167,7 +169,7 @@ export default function StartBySlowingDown() {
           <footer className="mt-16 pt-8 border-t border-border">
             <Link
               href="/blog"
-              className="inline-flex items-center gap-2 text-primary hover:text-primary/80 transition-colors group"
+              className="-my-2.5 inline-flex items-center gap-2 py-2.5 text-primary hover:text-primary/80 transition-colors group"
             >
               <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
               Back to The Notebook
@@ -179,3 +181,6 @@ export default function StartBySlowingDown() {
     </>
   );
 }
+
+// Search and AI data for this post (title, date, recipe details), prepared when the site is built
+export const getStaticProps = () => ({ props: { seo: journalPostMeta("start-by-slowing-down") } });

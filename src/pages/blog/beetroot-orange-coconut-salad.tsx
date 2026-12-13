@@ -1,14 +1,17 @@
 import { SEO } from "@/components/SEO";
+import { journalPostMeta, type JournalPostSEO } from "@/lib/schema-journal";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Clock, Users } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 
-export default function BeetrootOrangeCoconutSalad() {
+export default function BeetrootOrangeCoconutSalad({ seo }: { seo: JournalPostSEO }) {
   return (
     <>
       <SEO
         title="Beetroot, Orange + Coconut Salad - The Notebook | Copper + Cloves"
+        {...seo}
         description="For the hot summer days, we've come up with a quick and easy recipe- beetroots, oranges and coconuts come together in this refreshing, colourful salad."
         image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/beetroot-orange-coconut-salad.jpg"
       />
@@ -17,7 +20,7 @@ export default function BeetrootOrangeCoconutSalad() {
         <article className="container mx-auto max-w-4xl px-4 py-12">
           <Link
             href="/blog"
-            className="inline-flex items-center text-sm text-muted-foreground hover:text-foreground mb-8"
+            className="-mt-2.5 mb-6 inline-flex items-center py-2.5 text-sm text-muted-foreground hover:text-foreground"
           >
             ← Back to The Notebook
           </Link>
@@ -39,9 +42,13 @@ export default function BeetrootOrangeCoconutSalad() {
           </header>
 
           <div className="mb-12">
-            <img
+            <Image
               src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/beetroot-orange-coconut-salad.jpg"
               alt="Beetroot, Orange + Coconut Salad"
+              width={1500}
+              height={1500}
+              priority
+              sizes="(max-width: 896px) 100vw, 896px"
               className="w-full h-auto rounded-lg"
             />
           </div>
@@ -134,3 +141,6 @@ export default function BeetrootOrangeCoconutSalad() {
     </>
   );
 }
+
+// Search and AI data for this post (title, date, recipe details), prepared when the site is built
+export const getStaticProps = () => ({ props: { seo: journalPostMeta("beetroot-orange-coconut-salad") } });

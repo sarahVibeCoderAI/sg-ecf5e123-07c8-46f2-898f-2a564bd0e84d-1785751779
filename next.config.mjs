@@ -47,6 +47,10 @@ const nextConfig = {
   async headers() {
     return [{ source: "/:path*", headers: [{ key: "X-Content-Type-Options", value: "nosniff" }] }];
   },
+  // Old addresses that other sites still link to (e.g. magicpin's café listings)
+  async redirects() {
+    return [{ source: "/our-cafe", destination: "/cafes", permanent: true }];
+  },
 };
 
 export default nextConfig;

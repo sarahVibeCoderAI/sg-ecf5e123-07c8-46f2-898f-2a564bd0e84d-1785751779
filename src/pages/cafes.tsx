@@ -1,4 +1,8 @@
 import { SEO } from "@/components/SEO";
+import { cafeNodes, faqNode } from "@/lib/schema";
+import { cafesFaq } from "@/lib/cafes-faq";
+import { cafes as cafeInfo } from "@/lib/site";
+import { CafeHours } from "@/components/CafeHours";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -22,9 +26,9 @@ export default function Cafes() {
   {
     id: 1,
     name: "Indiranagar",
+    anchor: "indiranagar",
     description: "Our flagship, set in a beautiful white bungalow.",
     address: "549A, 9th A Main Rd, Hoysala Nagar, Indiranagar, Bengaluru, Karnataka 560038",
-    hours: "Monday: 11:30am – 8:00pm | Tuesday – Thursday: 9:30am – 8:00pm | Friday – Sunday: 9:30am – 8:30pm",
     phone: "+91 8904293030",
     image: "https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/c_c_cafe_4_.jpg",
     amenities: ["Dine-in", "Takeaway", "Pet Friendly", "Bookstore", "Boutique Shopping", "Garden Seating", "Indoor Seating"],
@@ -35,8 +39,8 @@ export default function Cafes() {
   {
     id: 2,
     name: "Lavelle Road",
+    anchor: "lavelle-road",
     address: "4, Walton Rd, Good Earth, off Lavelle Road, Ashok Nagar, Bengaluru, Karnataka 560001",
-    hours: "Monday – Sunday: 9:00am – 8:00pm",
     phone: "+91 8792194527",
     image: "https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/raj_11_of_23_.jpg",
     amenities: ["Garden Seating", "Indoor Seating", "Takeaway", "Pet Friendly", "Dine In", "Boutique Shopping"],
@@ -47,8 +51,8 @@ export default function Cafes() {
   {
     id: 3,
     name: "Domlur/The Studio",
+    anchor: "domlur",
     address: "4th Floor, 167, 2nd Stage, 2nd Cross, Shankarnag Rd, Domlur, Bengaluru, Karnataka 560071",
-    hours: "Monday – Sunday: 9:00am – 8:00pm",
     phone: "+91 9008426703",
     image: "https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/A7406794_1_.jpg",
     amenities: ["Workout Studio", "Dine-in", "Take Away", "Co-working Friendly", "Indoor Seating", "Natural Light", "Solo Friendly"],
@@ -61,8 +65,9 @@ export default function Cafes() {
   return (
     <>
       <SEO
-        title="Our Cafes | Copper + Cloves"
-        description="Visit our premium plant-based wellness cafes across Bangalore. Spacious cafes always filled with natural light." />
+        title="Our Cafés in Indiranagar, Lavelle Road & Domlur | Copper + Cloves"
+        description="Visit our 100% plant-based cafés in Indiranagar, Lavelle Road and Domlur, Bangalore: brunch, great coffee, gardens, a bookstore, community events and dog-friendly spaces."
+        jsonLd={[...cafeNodes(), faqNode("/cafes", cafesFaq)]} />
       
       <Navigation />
       <main>
@@ -238,29 +243,31 @@ export default function Cafes() {
         <section className="py-12 lg:py-16 bg-muted/30">
           <div className="container max-w-6xl">
             <div className="text-center mb-12 space-y-6">
-              <h2 
+              {/* The page's main heading (h1): the photo collage above has no text */}
+              <h1
                 className="font-display font-light leading-[1.1]"
                 style={{ fontSize: 'clamp(2.5rem, 5vw, 4.2rem)' }}>
                 Find Your Neighbourhood Café
-              </h2>
+              </h1>
               <div className="text-lg lg:text-xl text-foreground/80 leading-relaxed max-w-4xl mx-auto space-y-2">
                 <p>Nourishment Begins Here.</p>
                 <p>Fresh food made properly. Great coffee. Spaces that bring people together.</p>
               </div>
             </div>
-            <div className="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto items-stretch">
+            {/* Phones: stacked cards. Tablets: one wide card per café, photo on the left. Desktop: three columns. */}
+            <div className="grid lg:grid-cols-3 gap-8 max-w-7xl mx-auto items-stretch">
               {cafes.map((cafe) =>
-              <Card key={cafe.id} className="overflow-hidden border-border bg-card hover:shadow-lg transition-shadow flex flex-col h-full">
-                  <div className="relative h-64 overflow-hidden">
+              <Card key={cafe.id} id={cafe.anchor} className="scroll-mt-24 overflow-hidden border-border bg-card hover:shadow-lg transition-shadow flex flex-col h-full md:flex-row lg:flex-col">
+                  <div className="relative h-64 overflow-hidden md:h-auto md:w-2/5 md:shrink-0 lg:h-64 lg:w-auto">
                     <Image
                     src={cafe.image}
                     alt={`${cafe.name} cafe`}
                     fill
                     className="object-cover"
-                    sizes="(max-width: 768px) 100vw, 33vw" />
-                  
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 40vw, 33vw" />
+
                   </div>
-                  <CardContent className="p-8 space-y-4 flex flex-col flex-1">
+                  <CardContent className="p-6 sm:p-8 space-y-4 flex flex-col flex-1">
                     <div>
                       <h2 className="font-display text-2xl font-semibold mb-2">
                         {cafe.name}
@@ -283,7 +290,7 @@ export default function Cafes() {
                         <Phone className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
                         <div>
                           <p className="font-medium text-sm">Phone</p>
-                          <a href={`tel:${cafe.phone.replace(/\s/g, '')}`} className="text-sm text-foreground/70 hover:text-primary transition-colors">
+                          <a href={`tel:${cafe.phone.replace(/\s/g, '')}`} className="-my-2 inline-block py-2 text-sm text-foreground/70 hover:text-primary transition-colors">
                             {cafe.phone}
                           </a>
                         </div>
@@ -293,7 +300,7 @@ export default function Cafes() {
                         <Clock className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
                         <div>
                           <p className="font-medium text-sm">Hours</p>
-                          <p className="text-sm text-foreground/70">{cafe.hours}</p>
+                          <CafeHours id={cafe.anchor} className="text-sm text-foreground/70" />
                         </div>
                       </div>
 
@@ -388,7 +395,7 @@ export default function Cafes() {
                       href={event.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 ease-in-out"
+                      className="px-4 py-2.5 rounded-full text-sm font-medium transition-all duration-300 ease-in-out"
                       style={{
                         backgroundColor: '#FFFFFF',
                         color: '#305853',
@@ -468,10 +475,10 @@ export default function Cafes() {
         {/* Community Cards Section */}
         <section className="py-16 lg:py-24 bg-background">
           <div className="container max-w-7xl">
-            {/* Three Community Cards */}
-            <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto pb-12">
+            {/* Three Community Cards: stacked on phones, one wide row each on tablets, three columns on desktop */}
+            <div className="grid lg:grid-cols-3 gap-8 max-w-6xl mx-auto pb-12">
               {/* Indiranagar */}
-              <Card className="overflow-hidden border-border bg-white">
+              <Card className="overflow-hidden border-border bg-white md:grid md:grid-cols-2 md:items-center lg:block">
                 <Carousel className="w-full">
                   <CarouselContent>
                     <CarouselItem>
@@ -518,7 +525,7 @@ export default function Cafes() {
                   <CarouselPrevious className="left-2" />
                   <CarouselNext className="right-2" />
                 </Carousel>
-                <CardContent className="p-8 space-y-3">
+                <CardContent className="p-6 sm:p-8 space-y-3">
                   <h3 className="font-display text-2xl font-semibold">Indiranagar</h3>
                   <p className="font-semibold text-foreground/90">Books, brunch & community.</p>
                   <p className="text-sm text-foreground/70 leading-relaxed">
@@ -528,7 +535,7 @@ export default function Cafes() {
               </Card>
 
               {/* Lavelle Road */}
-              <Card className="overflow-hidden border-border bg-white">
+              <Card className="overflow-hidden border-border bg-white md:grid md:grid-cols-2 md:items-center lg:block">
                 <Carousel className="w-full">
                   <CarouselContent>
                     <CarouselItem>
@@ -575,7 +582,7 @@ export default function Cafes() {
                   <CarouselPrevious className="left-2" />
                   <CarouselNext className="right-2" />
                 </Carousel>
-                <CardContent className="p-8 space-y-3">
+                <CardContent className="p-6 sm:p-8 space-y-3">
                   <h3 className="font-display text-2xl font-semibold">Lavelle Road</h3>
                   <p className="font-semibold text-foreground/90">Brunch, shopping & slow weekends.</p>
                   <p className="text-sm text-foreground/70 leading-relaxed">
@@ -585,7 +592,7 @@ export default function Cafes() {
               </Card>
 
               {/* Domlur/The Studio */}
-              <Card className="overflow-hidden border-border bg-white">
+              <Card className="overflow-hidden border-border bg-white md:grid md:grid-cols-2 md:items-center lg:block">
                 <Carousel className="w-full">
                   <CarouselContent>
                     <CarouselItem>
@@ -642,7 +649,7 @@ export default function Cafes() {
                   <CarouselPrevious className="left-2" />
                   <CarouselNext className="right-2" />
                 </Carousel>
-                <CardContent className="p-8 space-y-3">
+                <CardContent className="p-6 sm:p-8 space-y-3">
                   <h3 className="font-display text-2xl font-semibold">Domlur/ The Studio</h3>
                   <p className="font-semibold text-foreground/90">Move, create & connect.</p>
                   <p className="text-sm text-foreground/70 leading-relaxed">
@@ -691,8 +698,8 @@ export default function Cafes() {
                 href="https://www.instagram.com/copperandcloves/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-foreground/70 hover:text-[#A36A53] transition-colors text-sm">
-                
+                className="inline-flex items-center gap-2 py-2.5 text-foreground/70 hover:text-[#A36A53] transition-colors text-sm">
+
                 join our 17k strong community
                 <ArrowRight className="w-4 h-4" />
               </a>
@@ -754,23 +761,12 @@ export default function Cafes() {
                 <p>Our cafés each have slightly different opening hours, so we've listed them below.</p>
                 
                 <div className="space-y-4">
-                  <div>
-                    <h4 className="font-semibold text-foreground mb-2">Indiranagar</h4>
-                    <p>Monday: 11:30am – 8:00pm<br />
-                    Tuesday – Thursday: 9:30am – 8:00pm<br />
-                    Friday – Sunday: 9:30am – 8:30pm</p>
-                  </div>
-                  
-                  <div>
-                    <h4 className="font-semibold text-foreground mb-2">Lavelle Road</h4>
-                    <p>Monday – Sunday: 9:00am – 7:00pm</p>
-                  </div>
-                  
-                  <div>
-                    <h4 className="font-semibold text-foreground mb-2">Domlur / The Studio</h4>
-                    <p>Monday – Saturday: 7:30am – 8:00pm<br />
-                    Sunday: 7:30am – 5:30pm</p>
-                  </div>
+                  {cafeInfo.map((c) => (
+                    <div key={c.id}>
+                      <h4 className="font-semibold text-foreground mb-2">{c.shortName}</h4>
+                      <CafeHours id={c.id} />
+                    </div>
+                  ))}
                 </div>
               </AccordionContent>
             </AccordionItem>
@@ -783,7 +779,7 @@ export default function Cafes() {
               <AccordionContent className="text-base md:text-lg text-foreground/70 leading-relaxed pt-4 space-y-4">
                 <div>
                   <h4 className="font-semibold text-foreground mb-2">Indiranagar</h4>
-                  <p>There's street parking along 9th A Main, where we're located. During the week it's usually easy to find a spot, but weekends can get busy. We don't currently offer valet parking, and we're just a two-minute walk from Indiranagar Metro Station, so we'd recommend taking the Metro or a cab if you can.</p>
+                  <p>We offer valet parking from Tuesday to Sunday. On Mondays, there's street parking along 9th A Main, where we're located, and it's usually easy to find a spot. We're also just a two-minute walk from Indiranagar Metro Station, so the Metro is an easy option too.</p>
                 </div>
                 
                 <div>

@@ -1,4 +1,7 @@
 import { SEO } from "@/components/SEO";
+import { cafeNodes } from "@/lib/schema";
+import { SITE_URL } from "@/lib/site";
+import { CafeHours } from "@/components/CafeHours";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Card, CardContent } from "@/components/ui/card";
@@ -19,8 +22,12 @@ export default function Contact() {
   return (
     <>
       <SEO
-        title="Contact Us | Copper + Cloves"
-        description="Get in touch with Copper + Cloves for catering, event space bookings, general inquiries, or feedback. We're here to help."
+        title="Contact Copper + Cloves | Cafés, Catering & Events in Bangalore"
+        description="Phone numbers and email for our Indiranagar, Lavelle Road and Domlur cafés, plus office catering, event space bookings at The Studio and partnerships."
+        jsonLd={[
+          { "@type": "ContactPage", "@id": `${SITE_URL}/contact#page`, url: `${SITE_URL}/contact`, name: "Contact Copper + Cloves", about: { "@id": `${SITE_URL}/#organization` } },
+          ...cafeNodes(),
+        ]}
       />
       <Navigation />
       <main>
@@ -53,10 +60,11 @@ export default function Contact() {
                           <Phone className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
                           <div className="space-y-2">
                             <h3 className="font-semibold text-foreground">Phone</h3>
-                            <div className="text-sm text-foreground/70 space-y-1">
-                              <p>Indiranagar Cafe enquiries: 8904293030</p>
-                              <p>Domlur/Wellness Event/Studio enquiries: 9008426703</p>
-                              <p>Lavelle Road Cafe enquiries: 8792194527</p>
+                            {/* Tap a number to call it on a phone */}
+                            <div className="text-sm text-foreground/70 space-y-3">
+                              <p>Indiranagar Cafe enquiries: <a href="tel:+918904293030" className="-my-1.5 inline-block py-1.5 text-primary hover:underline">8904293030</a></p>
+                              <p>Domlur/Wellness Event/Studio enquiries: <a href="tel:+919008426703" className="-my-1.5 inline-block py-1.5 text-primary hover:underline">9008426703</a></p>
+                              <p>Lavelle Road Cafe enquiries: <a href="tel:+918792194527" className="-my-1.5 inline-block py-1.5 text-primary hover:underline">8792194527</a></p>
                             </div>
                           </div>
                         </div>
@@ -69,7 +77,7 @@ export default function Contact() {
                             <h3 className="font-semibold text-foreground mb-2">Email</h3>
                             <a 
                               href="mailto:hello@copperandcloves.com"
-                              className="text-sm text-primary hover:underline"
+                              className="-my-2 inline-block py-2 text-sm text-primary hover:underline"
                             >
                               hello@copperandcloves.com
                             </a>
@@ -94,7 +102,7 @@ export default function Contact() {
                       </p>
                       <a
                         href="mailto:hello@copperandcloves.com"
-                        className="text-sm text-kale hover:underline block break-words"
+                        className="-mb-2 py-2 text-sm text-kale hover:underline block break-words"
                       >
                         hello@copperandcloves.com
                       </a>
@@ -114,7 +122,7 @@ export default function Contact() {
                       </p>
                       <a
                         href="mailto:thestudio@copperandcloves.com"
-                        className="text-sm text-kale hover:underline block break-words"
+                        className="-mb-2 py-2 text-sm text-kale hover:underline block break-words"
                       >
                         thestudio@copperandcloves.com
                       </a>
@@ -211,8 +219,8 @@ export default function Contact() {
                         id="newsletter-email"
                         name="entry.981765683"
                         type="email" 
-                        placeholder="Your email address" 
-                        className="flex-1"
+                        placeholder="Your email address"
+                        className="sm:flex-1"
                         required 
                       />
                       <Button type="submit" className="sm:w-auto">
@@ -251,14 +259,14 @@ export default function Contact() {
                     
                     <div className="flex items-start gap-2">
                       <Phone className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
-                      <a href="tel:+918904293030" className="hover:text-primary transition-colors">
+                      <a href="tel:+918904293030" className="-my-2 py-2 hover:text-primary transition-colors">
                         +91 8904293030
                       </a>
                     </div>
                     
                     <div className="flex items-start gap-2">
                       <Clock className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
-                      <p>9.30am - 8pm on weekdays and 8.30pm on weekends</p>
+                      <CafeHours id="indiranagar" />
                     </div>
                   </div>
 
@@ -266,7 +274,7 @@ export default function Contact() {
                     href="https://maps.app.goo.gl/HxsBbogFjbZVSEpK7"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-sm text-primary hover:underline"
+                    className="-mb-2 inline-flex items-center gap-2 py-2 text-sm text-primary hover:underline"
                   >
                     Get Directions
                     <ArrowRight className="w-4 h-4" />
@@ -287,14 +295,14 @@ export default function Contact() {
                     
                     <div className="flex items-start gap-2">
                       <Phone className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
-                      <a href="tel:+918792194527" className="hover:text-primary transition-colors">
+                      <a href="tel:+918792194527" className="-my-2 py-2 hover:text-primary transition-colors">
                         +91 8792194527
                       </a>
                     </div>
                     
                     <div className="flex items-start gap-2">
                       <Clock className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
-                      <p>9am - 8pm</p>
+                      <CafeHours id="lavelle-road" />
                     </div>
                   </div>
 
@@ -302,7 +310,7 @@ export default function Contact() {
                     href="https://maps.app.goo.gl/uYJyXegy1MTPichcA"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-sm text-primary hover:underline"
+                    className="-mb-2 inline-flex items-center gap-2 py-2 text-sm text-primary hover:underline"
                   >
                     Get Directions
                     <ArrowRight className="w-4 h-4" />
@@ -323,14 +331,14 @@ export default function Contact() {
                     
                     <div className="flex items-start gap-2">
                       <Phone className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
-                      <a href="tel:+919008426703" className="hover:text-primary transition-colors">
+                      <a href="tel:+919008426703" className="-my-2 py-2 hover:text-primary transition-colors">
                         +91 9008426703
                       </a>
                     </div>
                     
                     <div className="flex items-start gap-2">
                       <Clock className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
-                      <p>7.30am to 8pm</p>
+                      <CafeHours id="domlur" />
                     </div>
                   </div>
 
@@ -338,7 +346,7 @@ export default function Contact() {
                     href="https://maps.app.goo.gl/DQs1BRv2DzSW1uN59"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-sm text-primary hover:underline"
+                    className="-mb-2 inline-flex items-center gap-2 py-2 text-sm text-primary hover:underline"
                   >
                     Get Directions
                     <ArrowRight className="w-4 h-4" />

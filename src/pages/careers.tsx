@@ -33,8 +33,8 @@ export default function Careers() {
   return (
     <>
       <SEO
-        title="Careers | Join the Copper + Cloves Team"
-        description="Help us craft the future of plant-based hospitality in Bangalore. Explore open positions in cafe operations, culinary, marketing, and more."
+        title="Careers at Copper + Cloves | Plant-Based Café Jobs in Bangalore"
+        description="We're always hiring: chefs, baristas, front-of-house, managers, operations, marketing, events and wellness roles at our plant-based cafés in Bangalore."
       />
       <Navigation />
       <main>
@@ -125,12 +125,14 @@ export default function Careers() {
                     style={{ objectPosition: 'center 45%' }}
                   />
                 </div>
-                <div className="aspect-square relative rounded-lg overflow-hidden">
+                {/* On phones (2 columns) this fifth photo spans the full width instead of sitting alone */}
+                <div className="col-span-2 aspect-[3/2] relative rounded-lg overflow-hidden md:col-span-1 md:aspect-square">
                   <Image
                     src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/DSC08778-2.jpg"
                     alt="Working together"
                     fill
                     className="object-cover"
+                    style={{ objectPosition: "center 30%" }}
                   />
                 </div>
               </div>

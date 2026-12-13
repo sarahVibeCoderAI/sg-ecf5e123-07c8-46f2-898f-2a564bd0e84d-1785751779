@@ -1,16 +1,19 @@
 import { SEO } from "@/components/SEO";
+import { journalPostMeta, type JournalPostSEO } from "@/lib/schema-journal";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowLeft, Clock, Users } from "lucide-react";
 
-export default function SriLankanCoconutDal() {
+export default function SriLankanCoconutDal({ seo }: { seo: JournalPostSEO }) {
   return (
     <>
       <SEO
         title="Sri Lankan Coconut Dal | The Notebook - Copper + Cloves"
+        {...seo}
         description="My mum is from Sri Lanka and this is one of the dishes she cooked for us when we were young - a really comforting dish with familiar South Indian ingredients."
       />
       <Navigation />
@@ -62,11 +65,14 @@ export default function SriLankanCoconutDal() {
                 </div>
               </div>
 
-              <div className="aspect-video rounded-lg overflow-hidden">
-                <img
+              <div className="relative aspect-video rounded-lg overflow-hidden">
+                <Image
                   src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/sri-lankan-coconut-dal.jpg"
                   alt="Sri Lankan Coconut Dal"
-                  className="w-full h-full object-cover"
+                  fill
+                  priority
+                  sizes="(max-width: 896px) 100vw, 896px"
+                  className="object-cover"
                 />
               </div>
 
@@ -242,3 +248,6 @@ export default function SriLankanCoconutDal() {
     </>
   );
 }
+
+// Search and AI data for this post (title, date, recipe details), prepared when the site is built
+export const getStaticProps = () => ({ props: { seo: journalPostMeta("sri-lankan-coconut-dal") } });

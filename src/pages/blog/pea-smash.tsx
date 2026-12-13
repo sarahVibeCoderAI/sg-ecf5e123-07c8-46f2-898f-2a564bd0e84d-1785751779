@@ -1,14 +1,17 @@
 import { SEO } from "@/components/SEO";
+import { journalPostMeta, type JournalPostSEO } from "@/lib/schema-journal";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Clock, Users } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 
-export default function PeaSmash() {
+export default function PeaSmash({ seo }: { seo: JournalPostSEO }) {
   return (
     <>
       <SEO
         title="Pea Smash - The Notebook | Copper + Cloves"
+        {...seo}
         description="Give this a shot and it'll become a staple in your fridge. We just love it when you have something simple, delicious and versatile in the fridge that makes meal times easy."
         image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/pea-smash.jpg"
       />
@@ -17,7 +20,7 @@ export default function PeaSmash() {
         <article className="container mx-auto max-w-4xl px-4 py-12">
           <Link
             href="/blog"
-            className="inline-flex items-center text-sm text-muted-foreground hover:text-foreground mb-8"
+            className="-mt-2.5 mb-6 inline-flex items-center py-2.5 text-sm text-muted-foreground hover:text-foreground"
           >
             ← Back to The Notebook
           </Link>
@@ -39,9 +42,13 @@ export default function PeaSmash() {
           </header>
 
           <div className="mb-12">
-            <img
+            <Image
               src="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/pea-smash.jpg"
               alt="Pea Smash"
+              width={1500}
+              height={1500}
+              priority
+              sizes="(max-width: 896px) 100vw, 896px"
               className="w-full h-auto rounded-lg"
             />
           </div>
@@ -111,3 +118,6 @@ export default function PeaSmash() {
     </>
   );
 }
+
+// Search and AI data for this post (title, date, recipe details), prepared when the site is built
+export const getStaticProps = () => ({ props: { seo: journalPostMeta("pea-smash") } });

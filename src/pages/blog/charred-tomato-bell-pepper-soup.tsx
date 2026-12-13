@@ -1,4 +1,5 @@
 import { SEO } from "@/components/SEO";
+import { journalPostMeta, type JournalPostSEO } from "@/lib/schema-journal";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -6,11 +7,12 @@ import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
-export default function CharredTomatoBellPepperSoup() {
+export default function CharredTomatoBellPepperSoup({ seo }: { seo: JournalPostSEO }) {
   return (
     <>
       <SEO
         title="Charred Tomato + Bell Pepper Soup | The Notebook"
+        {...seo}
         description="The monsoons are finally here with their gloomy skies and chilly winds and there's nothing better than cosying up with a good book and a hot bowl of soup in this weather! This soup is full of fibre, vitamin C and healthy fats."
         image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/charred-tomato-bell-pepper-soup.jpg"
       />
@@ -219,3 +221,6 @@ export default function CharredTomatoBellPepperSoup() {
     </>
   );
 }
+
+// Search and AI data for this post (title, date, recipe details), prepared when the site is built
+export const getStaticProps = () => ({ props: { seo: journalPostMeta("charred-tomato-bell-pepper-soup") } });

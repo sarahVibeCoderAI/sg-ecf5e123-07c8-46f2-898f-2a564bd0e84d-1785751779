@@ -1,4 +1,5 @@
 import { SEO } from "@/components/SEO";
+import { journalPostMeta, type JournalPostSEO } from "@/lib/schema-journal";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -6,11 +7,12 @@ import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
-export default function VeganProteinCookieDough() {
+export default function VeganProteinCookieDough({ seo }: { seo: JournalPostSEO }) {
   return (
     <>
       <SEO
         title="Vegan Protein Cookie Dough | The Notebook"
+        {...seo}
         description="We used to love licking the bowl when baking, it can be such a joyful moment that brings out our inner child! This recipe aims to give you that nostalgic moment, without the uncomfortable feeling that can come from eating raw dough."
         image="https://copper-cloves-website.s3.ap-south-1.amazonaws.com/website/journal/vegan-protein-cookie-dough.jpg"
       />
@@ -182,3 +184,6 @@ export default function VeganProteinCookieDough() {
     </>
   );
 }
+
+// Search and AI data for this post (title, date, recipe details), prepared when the site is built
+export const getStaticProps = () => ({ props: { seo: journalPostMeta("vegan-protein-cookie-dough") } });

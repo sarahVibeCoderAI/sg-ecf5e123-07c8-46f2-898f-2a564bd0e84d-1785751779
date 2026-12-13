@@ -400,8 +400,9 @@ export function HomeRest() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Column: Text & CTA */}
           <div className="space-y-8">
-            <h2 className="font-display text-[28px] md:text-[36px] font-light whitespace-nowrap">
-              Bring Copper + Cloves Home
+            <h2 className="text-balance font-display text-[28px] md:text-[36px] font-light sm:whitespace-nowrap">
+              {/* non-breaking spaces keep the name "Copper + Cloves" on one line when it wraps on small phones */}
+              Bring Copper{" "}+{" "}Cloves Home
             </h2>
             
             <div className="space-y-6">
@@ -449,8 +450,8 @@ export function HomeRest() {
               <Input 
                 name="entry.981765683"
                 type="email" 
-                placeholder="Your email" 
-                className="flex-1 h-11"
+                placeholder="Your email"
+                className="h-11 sm:flex-1"
                 required 
               />
               <Button type="submit" size="lg" className="sm:w-auto h-11 gap-2 normal-case">
