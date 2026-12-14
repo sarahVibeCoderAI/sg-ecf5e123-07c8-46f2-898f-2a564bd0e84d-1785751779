@@ -52,8 +52,11 @@ const payoff = {
 
 // Which crossing-out each noise phrase is (0 to 3), so they go one after another
 const noiseOrder = purpose.noise.map((_, k) => purpose.noise.slice(0, k).filter((q) => q.noise).length);
-const STRIKE_START = 250; // ms after the paragraph reaches mid-screen
-const STRIKE_GAP = 600; // ms between crossings-out
+// The noise is left whole to be read first. The crossing-out starts once the reader has
+// scrolled on to "We think there's a simpler way." (when that line is a fifth of the way up the screen).
+const STRIKE_START = 100; // ms after that point is reached
+const STRIKE_GAP = 675; // ms between crossings-out
+const STRIKE_DURATION = 750; // ms each line takes to draw across its phrase
 
 export function HomePurpose() {
   const [struck, setStruck] = useState(false);
@@ -83,19 +86,16 @@ export function HomePurpose() {
         <motion.p {...rise} className="mb-8 max-w-2xl font-display text-[clamp(1.35rem,2.2vw,1.8rem)] leading-snug text-brand-oat/75">
           {purpose.tension}
         </motion.p>
-        <motion.p
-          onViewportEnter={() => setStruck(true)}
-          viewport={{ once: true, margin: "0px 0px -45% 0px" }}
-          className="font-display text-[clamp(1.9rem,4vw,3.4rem)] font-light leading-[1.22]"
-        >
+        <p className="font-display text-[clamp(1.9rem,4vw,3.4rem)] font-light leading-[1.22]">
           {purpose.noise.map((part, k) =>
             part.noise ? (
               <span
                 key={k}
-                className="bg-[linear-gradient(#C5A394,#C5A394)] bg-[position:0_60%] bg-no-repeat transition-[background-size,color] duration-[650ms] ease-out motion-reduce:transition-none"
+                className="bg-[linear-gradient(#C5A394,#C5A394)] bg-[position:0_60%] bg-no-repeat transition-[background-size,color] ease-out motion-reduce:transition-none"
                 style={{
                   backgroundSize: struck ? "100% 0.075em" : "0% 0.075em",
                   color: struck ? "rgba(244, 238, 230, 0.45)" : undefined,
+                  transitionDuration: `${STRIKE_DURATION}ms`,
                   transitionDelay: `${STRIKE_START + noiseOrder[k] * STRIKE_GAP}ms`,
                 }}
               >
@@ -105,15 +105,13 @@ export function HomePurpose() {
               <span key={k}>{part.text}</span>
             )
           )}
-        </motion.p>
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={struck ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-          transition={{ duration: 0.9, ease, delay: (STRIKE_START + 4 * STRIKE_GAP + 300) / 1000 }}
-          className="mt-12 font-display text-[clamp(2.2rem,4.6vw,4rem)] italic leading-tight text-brand-copper"
-        >
-          {purpose.simpler}
-        </motion.p>
+        </p>
+        {/* The line rises in as it comes into view; scrolling on past it starts the crossing-out */}
+        <motion.div onViewportEnter={() => setStruck(true)} viewport={{ once: true, margin: "0px 0px -20% 0px" }} className="mt-12">
+          <motion.p {...rise} className="font-display text-[clamp(2.2rem,4.6vw,4rem)] italic leading-tight text-brand-copper">
+            {purpose.simpler}
+          </motion.p>
+        </motion.div>
       </div>
 
       {/* 3. Addition: five capsules joined by the plus from our name. On phones the same sum is
