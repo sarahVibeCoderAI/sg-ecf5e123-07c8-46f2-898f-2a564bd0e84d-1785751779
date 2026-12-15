@@ -158,10 +158,17 @@ export function HomeRest() {
     {/* Food Made Properly */}
     <section className="py-16 lg:py-24 bg-muted/30">
       <div className="container max-w-7xl">
-        <div className="grid lg:grid-cols-2 gap-16 items-start">
-          {/* Text Content */}
-          <div className="space-y-8 lg:sticky lg:top-[120px] lg:self-start lg:z-10">
-            <h2 className="font-display font-light" style={{ fontSize: 'clamp(2.25rem, 4vw, 3rem)' }}>
+        <div className="grid lg:grid-cols-2 gap-y-8 lg:gap-16 items-start">
+          {/* Text Content.
+              Laptop: the whole text column stays put while the photos scroll.
+              Phone and tablet (one column): only the heading stays put, just under the
+              menu, while the photos scroll beneath it. "contents" lets the heading stick
+              for the length of the whole section, not just the length of the text. */}
+          <div className="contents lg:block lg:space-y-8 lg:sticky lg:top-[120px] lg:self-start lg:z-10">
+            <h2
+              className="sticky top-[65px] z-10 -my-3 bg-background py-3 font-display font-light lg:static lg:my-0 lg:bg-transparent lg:py-0"
+              style={{ fontSize: 'clamp(2.25rem, 4vw, 3rem)' }}
+            >
               Food Made Properly
             </h2>
             <p className="text-lg lg:text-xl text-foreground/80 leading-relaxed">
@@ -177,7 +184,7 @@ export function HomeRest() {
           </div>
 
           {/* Editorial Photo Collage */}
-          <div className="grid grid-cols-6 gap-4">
+          <div className="mt-8 grid grid-cols-6 gap-4 lg:mt-0">
             {/* Row 1 */}
             <div className="col-span-4 aspect-[4/3] relative rounded-lg overflow-hidden">
               <Image
