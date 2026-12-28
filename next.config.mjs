@@ -49,7 +49,14 @@ const nextConfig = {
   },
   // Old addresses that other sites still link to (e.g. magicpin's café listings)
   async redirects() {
-    return [{ source: "/our-cafe", destination: "/cafes", permanent: true }];
+    // The old event pages (/upcoming-events and everything under it) now go to our events on Urbanaut.
+    // Temporary (307), so it is easy to point them somewhere else later.
+    const events = "https://urbanaut.app/about-copperandcloves";
+    return [
+      { source: "/our-cafe", destination: "/cafes", permanent: true },
+      { source: "/upcoming-events", destination: events, permanent: false },
+      { source: "/upcoming-events/:path*", destination: events, permanent: false },
+    ];
   },
 };
 

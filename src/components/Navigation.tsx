@@ -12,6 +12,7 @@ const navLinks = [
   { href: "/", label: "Home" },
   { href: "/cafes", label: "Our Cafés" },
   { href: "/subscription", label: "Meal Subscription" },
+  { href: "/host-an-event", label: "Host an Event" },
   { href: "/blog", label: "Journal" },
   { href: "/careers", label: "Careers" },
   { href: "/contact", label: "Contact" },
@@ -87,13 +88,16 @@ export function Navigation() {
             />
           </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center justify-center flex-1 gap-6 xl:gap-10">
+          {/* Desktop Navigation. The gaps are sized for six links: wider gaps squeeze the logo. */}
+          <div className="hidden lg:flex items-center justify-center flex-1 gap-4 xl:gap-7">
             <Link href="/cafes" className={desktopLinkClass}>
               Our Cafes
             </Link>
             <Link href="/subscription" className={desktopLinkClass}>
               Meal Subscription
+            </Link>
+            <Link href="/host-an-event" className={desktopLinkClass}>
+              Host an Event
             </Link>
             <Link href="/blog" className={desktopLinkClass}>
               Journal

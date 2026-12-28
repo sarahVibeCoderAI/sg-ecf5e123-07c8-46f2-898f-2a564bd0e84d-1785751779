@@ -325,10 +325,11 @@ export function HomeRest() {
               From yoga brunches and reading socials to sober sundowners and community supper-clubs, we're creating spaces where people can slow down, connect and build meaningful friendships.
             </p>
             <Button asChild className="bg-sage text-white hover:bg-sage/90">
-              <Link href="/blog">
+              {/* Upcoming events are listed on Urbanaut, like the Community tile above */}
+              <a href="https://urbanaut.app/about-copperandcloves" target="_blank" rel="noopener noreferrer">
                 View Upcoming Events
                 <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
+              </a>
             </Button>
           </div>
         </div>
@@ -388,13 +389,16 @@ export function HomeRest() {
             Our Studio
           </h2>
           <p className="text-lg lg:text-xl leading-relaxed">
-            Daily schedule of movement classes and wellness events.
+            Movement classes, wellness events and a space you can hire for your own.
           </p>
-          <div className="pt-2">
+          <div className="pt-2 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Button asChild size="lg" className="bg-copper hover:bg-copper/90 text-white">
               <a href="https://www.thestudiobycopperandcloves.in/" target="_blank" rel="noopener noreferrer">
                 Explore Our Studio
               </a>
+            </Button>
+            <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white/10 hover:text-white">
+              <Link href="/host-an-event">Host an Event</Link>
             </Button>
           </div>
         </div>

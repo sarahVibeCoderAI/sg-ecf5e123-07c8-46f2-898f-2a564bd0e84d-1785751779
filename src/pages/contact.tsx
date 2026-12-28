@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { SEO } from "@/components/SEO";
 import { cafeNodes } from "@/lib/schema";
 import { SITE_URL } from "@/lib/site";
@@ -118,8 +119,15 @@ export default function Contact() {
                         Event Space Bookings
                       </h3>
                       <p className="text-sm text-foreground/70 leading-relaxed">
-                        Host workshops, wellness sessions, or community gatherings at our Studio.
+                        Hire the Studio in Domlur for birthdays, workshops, team days and shoots, from ₹3,000 an hour plus GST.
                       </p>
+                      <Link
+                        href="/host-an-event"
+                        className="-mb-2 inline-flex items-center gap-2 py-2 text-sm font-medium text-kale hover:underline"
+                      >
+                        See the space and prices
+                        <ArrowRight className="w-4 h-4" />
+                      </Link>
                       <a
                         href="mailto:thestudio@copperandcloves.com"
                         className="-mb-2 py-2 text-sm text-kale hover:underline block break-words"
@@ -326,7 +334,7 @@ export default function Contact() {
                   <div className="space-y-3 text-sm text-foreground/70">
                     <div className="flex items-start gap-2">
                       <MapPin className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
-                      <p>4th Floor, 2nd Cross, Shankanarg Road (off Double road), Domlur, Bangalore, 560071</p>
+                      <p>4th Floor, 167, 2nd Stage, 2nd Cross, Shankarnag Rd, Domlur, Bengaluru, Karnataka 560071</p>
                     </div>
                     
                     <div className="flex items-start gap-2">

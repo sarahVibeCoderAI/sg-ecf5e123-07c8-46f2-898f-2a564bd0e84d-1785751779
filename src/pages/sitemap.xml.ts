@@ -1,5 +1,5 @@
 import type { GetServerSideProps } from "next";
-import { SITE_URL, mainPages } from "@/lib/site";
+import { SITE_URL, mainPages, sitemapOnlyPages } from "@/lib/site";
 import { articles, isoDate } from "@/lib/journal";
 
 /**
@@ -13,7 +13,7 @@ const esc = (s: string) =>
 const loc = (path: string) => (path === "/" ? `${SITE_URL}/` : `${SITE_URL}${path}`);
 
 function buildSitemap(): string {
-  const pages = mainPages.map(
+  const pages = [...mainPages, ...sitemapOnlyPages].map(
     (p) => `  <url>\n    <loc>${loc(p.path)}</loc>\n    <changefreq>${p.path === "/blog" ? "weekly" : "monthly"}</changefreq>\n    <priority>${p.path === "/" ? "1.0" : "0.8"}</priority>\n  </url>`,
   );
   const posts = articles.map(

@@ -71,6 +71,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/host-an-event" className="block py-2.5 text-sm text-foreground/70 hover:text-primary transition-colors md:py-1.5 md:touch:py-2.5">
+                  Host an Event
+                </Link>
+              </li>
+              <li>
                 <Link href="/blog" className="block py-2.5 text-sm text-foreground/70 hover:text-primary transition-colors md:py-1.5 md:touch:py-2.5">
                   The Journal
                 </Link>

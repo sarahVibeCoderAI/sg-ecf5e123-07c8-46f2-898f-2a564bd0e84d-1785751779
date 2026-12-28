@@ -173,3 +173,6 @@ export const mainPages = [
   { path: "/careers", title: "Careers", summary: "Working at Copper + Cloves: culture, benefits and how to apply." },
   { path: "/contact", title: "Contact", summary: "Phone numbers, email addresses, catering and event-space enquiries." },
 ] as const;
+
+/** Pages in the sitemap that /llms.txt doesn't describe yet. To add one there, move it into mainPages. */
+export const sitemapOnlyPages = [{ path: "/host-an-event" }] as const;

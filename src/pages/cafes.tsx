@@ -58,6 +58,7 @@ export default function Cafes() {
     amenities: ["Workout Studio", "Dine-in", "Take Away", "Co-working Friendly", "Indoor Seating", "Natural Light", "Solo Friendly"],
     deliveryRadius: "3km delivery radius",
     mapsUrl: "https://maps.app.goo.gl/DQs1BRv2DzSW1uN59",
+    hostHref: "/host-an-event",
     tags: []
   }];
 
@@ -313,12 +314,19 @@ export default function Cafes() {
                       </div>
                     </div>
 
-                    <div className="pt-6 mt-auto border-t border-border">
-                      <Button asChild className="w-full bg-secondary hover:bg-secondary/90 text-white">
+                    {/* Domlur also links to hiring the Studio: the two buttons sit side by side when
+                        the card is wide enough (tablets), one above the other when it isn't */}
+                    <div className="pt-6 mt-auto border-t border-border flex flex-wrap gap-3">
+                      <Button asChild className="flex-1 basis-40 bg-secondary hover:bg-secondary/90 text-white">
                         <a href={cafe.mapsUrl} target="_blank" rel="noopener noreferrer">
                           Get Directions
                         </a>
                       </Button>
+                      {cafe.hostHref &&
+                      <Button asChild variant="outline" className="flex-1 basis-40 border-secondary text-secondary hover:bg-secondary/5 hover:text-secondary">
+                          <Link href={cafe.hostHref}>Host an Event Here</Link>
+                        </Button>
+                      }
                     </div>
                   </CardContent>
                 </Card>
